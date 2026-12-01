@@ -1,0 +1,110 @@
+{
+  "2kola tunelowa 2 01 221 warsaw warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "2Koła, Tunelowa 2, 01-221, Warsaw, Warszawa"
+  },
+  "centrum e10 ul elektronowa 10 03 219 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Centrum E10, ul. Elektronowa 10, 03-219, Warszawa, Warszawa"
+  },
+  "dom technika not ul tadeusza czackiego 3 5 00 043 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Dom Technika NOT, ul. Tadeusza Czackiego 3/5, 00-043, Warszawa, Warszawa"
+  },
+  "falcon klub bilardowy mysliborska 114 03 140 warszawa warsaw warszawa": {
+    "display": "Falcon Klub Bilardowy, 114, Myśliborska, Tarchomin Kościelny, Tarchomin, Białołęka, Warszawa, województwo mazowieckie, 03-185, Polska",
+    "district": "bialoleka",
+    "fetched_at": "2026-12-01",
+    "query": "Falcon Klub Bilardowy, Myśliborska 114, 03-140 Warszawa, Warsaw, Warszawa"
+  },
+  "klub hybrydy ul zlota 7 9 02 789 warsaw warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Klub Hybrydy, ul. Złota 7/9, 02-789, Warsaw, Warszawa"
+  },
+  "loft44 powazkowska 44a 01 797 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Loft44, Powązkowska 44a, 01-797, Warszawa, Warszawa"
+  },
+  "palac kultury i nauki sala starzynskiego plac defilad 1 00 901 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Pałac Kultury i Nauki, Sala Starzyńskiego, plac Defilad 1, 00-901, Warszawa, Warszawa"
+  },
+  "palac staszica sala lustrzana ul nowy swiat 72 00 330 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Pałac Staszica - Sala Lustrzana, ul. Nowy Świat 72, 00-330, Warszawa, Warszawa"
+  },
+  "pawilon poludniowy muzeum wojska polskiego ul gwardii 4 01 519 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Pawilon Południowy Muzeum Wojska Polskiego, ul. Gwardii 4, 01-519, Warszawa, Warszawa"
+  },
+  "pracovnia art club ul ksiedza jerzego popieluszki 16 00 999 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Pracovnia Art-Club, ul. Księdza Jerzego Popiełuszki 16, 00-999, Warszawa, Warszawa"
+  },
+  "sala koncertowa fryderyk podwale 15 00 252 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Sala Koncertowa Fryderyk, Podwale 15, 00-252, Warszawa, Warszawa"
+  },
+  "sala prowincjalska przy klasztorze oo dominikanow ul freta 10 00 227 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Sala Prowincjalska przy Klasztorze oo. Dominikanów, ul. Freta 10, 00-227, Warszawa, Warszawa"
+  },
+  "stara galeria zpaf plac zamkowy 8 00 227 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Stara Galeria ZPAF, Plac Zamkowy 8, 00-227, Warszawa, Warszawa"
+  },
+  "tawerna korsarz ul gostynska 45 01 165 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Tawerna Korsarz, ul. Gostyńska 45, 01-165, Warszawa, Warszawa"
+  },
+  "teatr polski im arnolda szyfmana ul kazimierza karasia 2 00 327 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Teatr Polski im. Arnolda Szyfmana, ul. Kazimierza Karasia 2, 00-327, Warszawa, Warszawa"
+  },
+  "teatr scena wspolczesna al jerozolimskie 181 wejscie b1 02 222 warszawa warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Teatr Scena Współczesna, al. Jerozolimskie 181 (wejście b1), 02-222, Warszawa, Warszawa"
+  },
+  "voodoo warsaw warszawa": {
+    "display": "VooDoo Club, 48A, Aleja Prymasa Tysiąclecia, Odolany, Wola, Warszawa, województwo mazowieckie, 01-242, Polska",
+    "district": "wola",
+    "fetched_at": "2026-12-01",
+    "query": "VooDoo, Warsaw, Warszawa"
+  },
+  "warsaw national philharmonic filharmonia narodowa jasna 5 00 950 warsaw warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Warsaw National Philharmonic / Filharmonia Narodowa, Jasna 5, 00-950, Warsaw, Warszawa"
+  }
+}

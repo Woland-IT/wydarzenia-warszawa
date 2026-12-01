@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wydarzenia w Warszawie – według dzielnic</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1.25rem 1rem 3rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; line-height: 1.45; color: #111; background: #fff; }
+    main { max-width: 54rem; margin: 0 auto; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.6rem; font-weight: 600; }
+    .meta { margin: 0 0 1.1rem; color: #444; }
+    .district-bar { margin: 0 0 0.75rem; }
+    .district-bar label { display: block; font-size: 0.92rem; color: #444; margin-bottom: 0.25rem; }
+    .district-bar select { font: inherit; width: 100%; max-width: 22rem; padding: 0.4rem 0.5rem; }
+    .tablist { display: flex; flex-wrap: wrap; gap: 0.15rem 0; border-bottom: 1px solid #ddd; margin: 0 0 0.75rem; }
+    .tablist button { cursor: pointer; padding: 0.45rem 0.65rem 0.5rem; color: #444; background: transparent; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; font: inherit; }
+    .tablist button[aria-selected="true"] { color: #111; border-bottom-color: #111; font-weight: 600; }
+    .n { color: #666; font-weight: 400; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.65rem; }
+    .filters button { cursor: pointer; font: inherit; font-size: 0.92rem; padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; color: #333; }
+    .filters button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+    .filters button[aria-pressed="true"] .n { color: #ddd; }
+    .filters button:disabled { opacity: 0.45; cursor: default; }
+    h2 { margin: 1.5rem 0 0.5rem; font-size: 1.15rem; font-weight: 600; }
+    h3 { margin: 1rem 0 0.35rem; font-size: 1rem; font-weight: 600; }
+    .note, .city-meta { margin: 0 0 0.75rem; color: #444; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem 0.55rem 0; border-bottom: 1px solid #ddd; }
+    th { font-weight: 600; border-bottom: 1px solid #111; }
+    td.date { white-space: nowrap; }
+    .tag { display: inline-block; margin-left: 0.35rem; font-size: 0.78rem; color: #555; border: 1px solid #ccc; border-radius: 4px; padding: 0 0.3rem; vertical-align: 1px; font-weight: 400; }
+    .sub { display: block; color: #555; font-size: 0.9rem; font-weight: 400; margin-top: 0.1rem; }
+    a { color: #0645ad; }
+    a:visited { color: #5a2d7a; }
+    .more { margin: 1.25rem 0 0; }
+    .more button { cursor: pointer; font: inherit; padding: 0.45rem 0.8rem; border: 1px solid #111; background: #fff; color: #111; }
+    footer { margin-top: 2.5rem; color: #444; font-size: 0.9rem; }
+    footer p { margin: 0.4rem 0 0; }
+    @media (max-width: 640px) {
+      thead { display: none; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      tr { padding: 0.85rem 0; border-bottom: 1px solid #ddd; }
+      td { padding: 0.1rem 0; border: 0; }
+      td.title { font-weight: 600; margin-top: 0.15rem; }
+      td.date { white-space: normal; }
+    }
+    @media (min-width: 721px) {
+      .district-bar { display: none; }
+    }
+    @media (max-width: 720px) {
+      .tablist { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Wydarzenia w Warszawie</h1>
+    <p class="meta" id="meta">Wczytuję listę wydarzeń…</p>
+    <div id="app"></div>
+    <footer>
+      <p>Lista powstaje z publicznych danych: <a href="https://bywa.my/">bywa.my</a> (repertuar miejsc kultury), <a href="https://www.songkick.com/metro-areas/31787-poland-warsaw">Songkick</a>, <a href="https://www.kupbilecik.pl/pl/concerts?qc=3">KupBilecik</a> oraz <a href="https://xyz.um.warszawa.pl/B/Bezpieczna/Widget/widget.php">Bazy Imprez Masowych</a> m.st. Warszawy. Odświeża się automatycznie co 3 dni.</p>
+      <p>Zwykłe seanse kinowe są pomijane (zostają pokazy specjalne i festiwale). Godziny i miejsca mogą się zmienić — przed wyjściem sprawdź stronę wydarzenia. Dzielnica wynika ze źródła, adresu albo słownika miejsc; jeśli się nie da jej ustalić, wydarzenie jest w zakładce „Nieustalona”.</p>
+    </footer>
+  </main>
+  <script>
+    const MONTH_PL = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+    const MONTH_NOM = ["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"];
+    const DAY_PL = ["nd","pn","wt","śr","czw","pt","sb"];
+    const CAT_SHORT = { koncert: "muzyka", teatr: "teatr", wystawa: "wystawa", festiwal: "festiwal", targi: "targi", sport: "sport", spotkania: "spotkanie", kino: "kino", inne: "inne" };
+    const INITIAL_DAYS = 21;
+    let DATA = null;
+    const state = { district: "all", category: "all", free: false, kids: false, days: INITIAL_DAYS };
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function plural(n) {
+      if (n === 1) return "1 wydarzenie";
+      const m10 = n % 10, m100 = n % 100;
+      return n + (m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14) ? " wydarzenia" : " wydarzeń");
+    }
+    function fmtDate(iso, time, withDay) {
+      if (!iso) return "";
+      const [y, m, d] = iso.split("-").map(Number);
+      let t = d + " " + MONTH_PL[m - 1];
+      if (withDay) t = DAY_PL[new Date(y, m - 1, d).getDay()] + ", " + t;
+      else t += " " + y;
+      if (time) t += ", " + time;
+      return t;
+    }
+    function fmtRange(e) {
+      if (e.date_to && e.date_to !== e.date) {
+        const [y1, m1, d1] = e.date.split("-").map(Number);
+        const [y2, m2, d2] = e.date_to.split("-").map(Number);
+        if (y1 === y2 && m1 === m2) return d1 + "–" + d2 + " " + MONTH_PL[m1 - 1];
+        return fmtDate(e.date) + " – " + fmtDate(e.date_to);
+      }
+      return fmtDate(e.date, e.time, true);
+    }
+    function linkLabel(e) {
+      if (e.source) return e.source;
+      try { return new URL(e.url).hostname.replace(/^www\./, ""); } catch (err) { return "link"; }
+    }
+    function tabs() {
+      return [{ id: "all", name: "Wszystkie" }].concat(DATA.districts).concat([{ id: "nieustalona", name: "Nieustalona" }]);
+    }
+    function matches(e) {
+      if (state.district !== "all" && e.district !== state.district) return false;
+      if (state.category !== "all" && e.category !== state.category) return false;
+      if (state.free && !e.free) return false;
+      if (state.kids && !e.kids) return false;
+      return true;
+    }
+    function uniqueDays(events) {
+      const days = [];
+      for (const e of events) {
+        if (!days.length || days[days.length - 1] !== e.date) days.push(e.date);
+      }
+      return days;
+    }
+
+    function renderPanel() {
+      const allForDistrict = DATA.events.filter((e) => state.district === "all" || e.district === state.district);
+      const filtered = allForDistrict.filter(matches);
+      const days = uniqueDays(filtered);
+      const visibleDays = new Set(days.slice(0, state.days));
+      const visible = filtered.filter((e) => visibleDays.has(e.date));
+      const hidden = filtered.length - visible.length;
+
+      let html = "<div class=\"filters\" role=\"group\" aria-label=\"Rodzaj\">";
+      const opts = [{ id: "all", name: "Wszystkie" }].concat(DATA.categories);
+      for (const t of opts) {
+        const n = t.id === "all" ? allForDistrict.filter((e) => (!state.free || e.free) && (!state.kids || e.kids)).length
+          : allForDistrict.filter((e) => e.category === t.id && (!state.free || e.free) && (!state.kids || e.kids)).length;
+        html += "<button type=\"button\" data-cat=\"" + t.id + "\" aria-pressed=\"" + (state.category === t.id) + "\"" + (n ? "" : " disabled") + ">" +
+          esc(t.name) + " <span class=\"n\">" + n + "</span></button>";
+      }
+      html += "</div>";
+      html += "<div class=\"filters\" role=\"group\" aria-label=\"Dodatkowe filtry\">";
+      const freeN = allForDistrict.filter((e) => e.free && (state.category === "all" || e.category === state.category) && (!state.kids || e.kids)).length;
+      const kidsN = allForDistrict.filter((e) => e.kids && (state.category === "all" || e.category === state.category) && (!state.free || e.free)).length;
+      html += "<button type=\"button\" data-flag=\"free\" aria-pressed=\"" + state.free + "\"" + (freeN ? "" : " disabled") + ">Bezpłatne <span class=\"n\">" + freeN + "</span></button>";
+      html += "<button type=\"button\" data-flag=\"kids\" aria-pressed=\"" + state.kids + "\"" + (kidsN ? "" : " disabled") + ">Dla dzieci <span class=\"n\">" + kidsN + "</span></button>";
+      html += "</div>";
+
+      if (DATA.sources_failed && DATA.sources_failed.length) {
+        html += "<p class=\"note\">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać: " + esc(DATA.sources_failed.join(", ")) + ".</p>";
+      }
+      if (!filtered.length) {
+        html += "<p>Brak wydarzeń w wybranym okresie i filtrach.</p>";
+      } else {
+        let monthKey = null, dayKey = null, rows = [];
+        const flush = () => {
+          if (!rows.length) return;
+          html += "<table><thead><tr><th>Data i godzina</th><th>Wydarzenie</th><th>Miejsce</th><th>Link</th></tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+          rows = [];
+        };
+        for (const e of visible) {
+          const mk = e.date.slice(0, 7);
+          if (mk !== monthKey) {
+            flush();
+            const [y, m] = mk.split("-").map(Number);
+            html += "<h2>" + MONTH_NOM[m - 1] + " " + y + "</h2>";
+            monthKey = mk;
+            dayKey = null;
+          }
+          if (e.date !== dayKey && (!e.date_to || e.date_to === e.date)) {
+            dayKey = e.date;
+          }
+          const districtName = (DATA.districts.find((d) => d.id === e.district) || {}).name || (e.district === "nieustalona" ? "Nieustalona" : "");
+          const place = esc(e.venue || "") + (e.address && e.address !== e.venue ? "<span class=\"sub\">" + esc(e.address) + "</span>" : "") +
+            (state.district === "all" && districtName ? "<span class=\"sub\">" + esc(districtName) + "</span>" : "");
+          const tags = (state.category === "all" ? "<span class=\"type tag\">" + esc(CAT_SHORT[e.category] || e.category) + "</span>" : "") +
+            (e.free ? "<span class=\"tag\">wstęp wolny</span>" : "") +
+            (e.kids ? "<span class=\"tag\">dla dzieci</span>" : "") +
+            (e.festival ? "<span class=\"tag\">" + esc(e.festival) + "</span>" : "");
+          rows.push("<tr><td class=\"date\">" + esc(fmtRange(e)) + "</td>" +
+            "<td class=\"title\">" + esc(e.title) + tags + "</td>" +
+            "<td>" + place + "</td>" +
+            "<td>" + (e.url ? "<a href=\"" + esc(e.url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(linkLabel(e)) + "</a>" : "") + "</td></tr>");
+        }
+        flush();
+        if (hidden > 0) {
+          html += "<p class=\"more\"><button type=\"button\" id=\"more\">Pokaż dalsze terminy (" + hidden + ")</button></p>";
+        }
+      }
+
+      const panel = document.getElementById("panel");
+      panel.innerHTML = html;
+      panel.querySelectorAll(".filters button[data-cat]").forEach((b) => b.addEventListener("click", () => {
+        state.category = b.dataset.cat;
+        state.days = INITIAL_DAYS;
+        renderPanel();
+      }));
+      panel.querySelectorAll(".filters button[data-flag]").forEach((b) => b.addEventListener("click", () => {
+        state[b.dataset.flag] = !state[b.dataset.flag];
+        state.days = INITIAL_DAYS;
+        renderPanel();
+      }));
+      const more = document.getElementById("more");
+      if (more) more.addEventListener("click", () => { state.days += INITIAL_DAYS; renderPanel(); });
+    }
+
+    function activate(districtId) {
+      const known = tabs().some((d) => d.id === districtId);
+      state.district = known ? districtId : "all";
+      const n = DATA.events.filter((e) => matches(Object.assign({}, e, { /* check after district set */ }))).length;
+      const inCat = DATA.events.filter((e) => (state.district === "all" || e.district === state.district) && (state.category === "all" || e.category === state.category)).length;
+      if (!inCat) state.category = "all";
+      state.days = INITIAL_DAYS;
+      document.querySelectorAll(".tablist button").forEach((b) => b.setAttribute("aria-selected", b.dataset.district === state.district ? "true" : "false"));
+      const sel = document.getElementById("district-select");
+      if (sel) sel.value = state.district;
+      if (history.replaceState) history.replaceState(null, "", "#" + state.district);
+      renderPanel();
+    }
+
+    function render(data) {
+      DATA = data;
+      const upd = (data.updated_at || "").slice(0, 10);
+      document.getElementById("meta").textContent =
+        "Ostatnia aktualizacja: " + (upd ? fmtDate(upd) : "nieznana") + " · " + plural(data.events.length) +
+        " · " + fmtDate(data.date_from) + " – " + fmtDate(data.date_to);
+      const items = tabs();
+      let html = "<div class=\"district-bar\"><label for=\"district-select\">Dzielnica</label><select id=\"district-select\">";
+      for (const d of items) {
+        const n = d.id === "all" ? data.events.length : data.events.filter((e) => e.district === d.id).length;
+        html += "<option value=\"" + d.id + "\">" + esc(d.name) + " (" + n + ")</option>";
+      }
+      html += "</select></div>";
+      html += "<div class=\"tablist\" role=\"tablist\" aria-label=\"Dzielnice\">";
+      for (const d of items) {
+        const n = d.id === "all" ? data.events.length : data.events.filter((e) => e.district === d.id).length;
+        html += "<button type=\"button\" role=\"tab\" data-district=\"" + d.id + "\">" + esc(d.name) + " <span class=\"n\">" + n + "</span></button>";
+      }
+      html += "</div><section id=\"panel\" role=\"tabpanel\"></section>";
+      const app = document.getElementById("app");
+      app.innerHTML = html;
+      app.querySelectorAll(".tablist button").forEach((b) => b.addEventListener("click", () => activate(b.dataset.district)));
+      document.getElementById("district-select").addEventListener("change", (ev) => activate(ev.target.value));
+      const want = (location.hash || "").slice(1);
+      activate(items.some((d) => d.id === want) ? want : "all");
+    }
+
+    fetch("data/events.json", { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(render)
+      .catch((err) => {
+        document.getElementById("meta").textContent = "Nie udało się wczytać listy wydarzeń.";
+        document.getElementById("app").innerHTML = "<p>Spróbuj odświeżyć stronę. (" + esc(err.message) + ")</p>";
+      });
+  </script>
+</body>
+</html>
