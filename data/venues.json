@@ -1119,6 +1119,10 @@
       "district": "srodmiescie",
       "postcode": "00-327"
     },
+    "ul konwiktorskiej 6": {
+      "address": "ul. Konwiktorskiej 6",
+      "district": "zoliborz"
+    },
     "ul kruczkowskiego 3b warsaw": {
       "address": "ul. Kruczkowskiego 3B, Warsaw",
       "district": "srodmiescie"
@@ -1168,6 +1172,10 @@
       "district": "ursynow",
       "postcode": "02-781"
     },
+    "ul pradzynskiego 12 14": {
+      "address": "ul. Prądzyńskiego 12/14",
+      "district": "wola"
+    },
     "ul rozlogi 18": {
       "address": "ul. Rozłogi 18, 01-310, Warszawa",
       "district": "bemowo",
@@ -1212,6 +1220,22 @@
       "address": "Ulica Dziekania 1, 00-279, Warszawa",
       "district": "srodmiescie",
       "postcode": "00-279"
+    },
+    "ulica lazienkowska 6a hala torwar i": {
+      "address": "Ulica Łazienkowska 6A, Hala Torwar I",
+      "district": "srodmiescie"
+    },
+    "ulica lazienkowska 6a torwar i": {
+      "address": "Ulica Łazienkowska 6A TORWAR I",
+      "district": "srodmiescie"
+    },
+    "ulica modlinska 6d global expo": {
+      "address": "Ulica Modlińska 6D, Global Expo",
+      "district": "bialoleka"
+    },
+    "ulica rtm w pileckiego 122 hala arena ursynow": {
+      "address": "Ulica rtm. W. Pileckiego 122 Hala Arena Ursynów",
+      "district": "ursynow"
     },
     "v poprzeczna 13": {
       "address": "V Poprzeczna 13, 04-611 Warszawa",
@@ -2019,6 +2043,10 @@
     }
   },
   "venues": {
+    "2 i 3 warszawskiego centrum expo xxi": {
+      "district": "wola",
+      "name": "Hala 2 i 3 Warszawskiego Centrum EXPO XXI"
+    },
     "2kola": {
       "address": "Tunelowa 2, 01-221, Warsaw",
       "district": "wola",
@@ -2430,6 +2458,16 @@
     "gunia nowik gallery": {
       "district": "srodmiescie",
       "name": "Gunia Nowik Gallery"
+    },
+    "hala 2 i 3 warszawskiego centrum expo xxi": {
+      "address": "ul. Prądzyńskiego 12/14",
+      "district": "wola",
+      "name": "Hala 2 i 3 Warszawskiego Centrum EXPO XXI"
+    },
+    "hala cos torwar": {
+      "address": "ul. Łazienkowska 6A",
+      "district": "srodmiescie",
+      "name": "Hala COS Torwar"
     },
     "hashtag lab": {
       "address": "Barska 29, 02-315 Warszawa",
@@ -3042,6 +3080,11 @@
       "district": "wola",
       "name": "Stacja Muzeum"
     },
+    "stadion scs aktywna warszawa": {
+      "address": "ul. Konwiktorskiej 6",
+      "district": "zoliborz",
+      "name": "Stadion SCS Aktywna Warszawa"
+    },
     "stara galeria zpaf": {
       "address": "Plac Zamkowy 8, 00-227, Warszawa",
       "district": "srodmiescie",
@@ -3250,6 +3293,26 @@
       "address": "Gandhi 9, 02-776 Warszawa",
       "district": "ursynow",
       "name": "UCK Alternatywy"
+    },
+    "ulica lazienkowska 6a hala torwar i": {
+      "address": "Ulica Łazienkowska 6A, Hala Torwar I",
+      "district": "srodmiescie",
+      "name": "Ulica Łazienkowska 6A, Hala Torwar I"
+    },
+    "ulica lazienkowska 6a torwar i": {
+      "address": "Ulica Łazienkowska 6A TORWAR I",
+      "district": "srodmiescie",
+      "name": "Ulica Łazienkowska 6A TORWAR I"
+    },
+    "ulica modlinska 6d global expo": {
+      "address": "Ulica Modlińska 6D, Global Expo",
+      "district": "bialoleka",
+      "name": "Ulica Modlińska 6D, Global Expo"
+    },
+    "ulica rtm w pileckiego 122 hala arena ursynow": {
+      "address": "Ulica rtm. W. Pileckiego 122 Hala Arena Ursynów",
+      "district": "ursynow",
+      "name": "Ulica rtm. W. Pileckiego 122 Hala Arena Ursynów"
     },
     "ursynowskie centrum kultury alternatywy": {
       "address": "ul. Indiry Gandhi 9, 02-776, Warszawa",

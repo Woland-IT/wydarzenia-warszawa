@@ -95,6 +95,18 @@
     "fetched_at": "2026-12-01",
     "query": "Teatr Scena Współczesna, al. Jerozolimskie 181 (wejście b1), 02-222, Warszawa, Warszawa"
   },
+  "ulica lazienkowska 6a warszawa polska": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Ulica Łazienkowska 6A, Warszawa, Polska"
+  },
+  "ulica obroncow tobruku 40 warszawa polska": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-01",
+    "query": "Ulica Obrońców Tobruku 40, Warszawa, Polska"
+  },
   "voodoo warsaw warszawa": {
     "display": "VooDoo Club, 48A, Aleja Prymasa Tysiąclecia, Odolany, Wola, Warszawa, województwo mazowieckie, 01-242, Polska",
     "district": "wola",
