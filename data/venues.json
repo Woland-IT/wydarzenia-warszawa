@@ -35,6 +35,11 @@
       "district": "srodmiescie",
       "postcode": "00-638"
     },
+    "al jerozolimskie 121 123": {
+      "address": "Al. Jerozolimskie 121/123, 02-017 Warszawa",
+      "district": "ochota",
+      "postcode": "02-017"
+    },
     "al jerozolimskie 181 wejscie b1": {
       "address": "al. Jerozolimskie 181 (wejście b1), 02-222, Warszawa",
       "district": "wlochy",
@@ -45,6 +50,11 @@
       "district": "srodmiescie",
       "postcode": "00-374"
     },
+    "al jerozolimskie 200": {
+      "address": "Al. Jerozolimskie 200, 02-486 Warszawa",
+      "district": "wlochy",
+      "postcode": "02-486"
+    },
     "al jerozolimskie 3": {
       "address": "Al. Jerozolimskie 3, 00-495 Warszawa",
       "district": "srodmiescie",
@@ -54,6 +64,11 @@
       "address": "Al. Jerozolimskie 6, 00-374 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-374"
+    },
+    "al niepodleglosci 19": {
+      "address": "Al. Niepodległości 19, 02-653 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-653"
     },
     "al reymonta 6": {
       "address": "Al. Reymonta 6, 01-842 Warszawa",
@@ -105,10 +120,20 @@
       "district": "bialoleka",
       "postcode": "03-126"
     },
+    "astronautow 1": {
+      "address": "Astronautów 1, 02-154 Warszawa",
+      "district": "wlochy",
+      "postcode": "02-154"
+    },
     "bacha 15": {
       "address": "Bacha 15, 02-743 Warszawa",
       "district": "mokotow",
       "postcode": "02-743"
+    },
+    "baleya 9": {
+      "address": "Baleya 9, 02-132 Warszawa",
+      "district": "ochota",
+      "postcode": "02-132"
     },
     "barska 29": {
       "address": "Barska 29, 02-315 Warszawa",
@@ -150,10 +175,25 @@
       "district": "bielany",
       "postcode": "01-923"
     },
+    "bonifacego 90": {
+      "address": "Bonifacego 90, 02-940 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-940"
+    },
     "branickiego 17": {
       "address": "Branickiego 17, 02-972 Warszawa",
       "district": "wilanow",
       "postcode": "02-972"
+    },
+    "broniewskiego 9a": {
+      "address": "Broniewskiego 9a, 01-780 Warszawa",
+      "district": "zoliborz",
+      "postcode": "01-780"
+    },
+    "browarna 4": {
+      "address": "Browarna 4, 00-338 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-338"
     },
     "brzozowa 11 13": {
       "address": "Brzozowa 11/13, 00-286 Warszawa",
@@ -164,6 +204,11 @@
       "address": "Brzozowa 6/8a, 00-286 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-286"
+    },
+    "bukietowa 4a": {
+      "address": "Bukietowa 4a, 02-650 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-650"
     },
     "bulwar flotylii pinskiej 1a": {
       "address": "Bulwar Flotylii Pińskiej 1a, 00-468 Warszawa",
@@ -189,6 +234,16 @@
       "address": "Czarnieckiego 51, 01-521 Warszawa",
       "district": "zoliborz",
       "postcode": "01-521"
+    },
+    "czerniakowska 178a": {
+      "address": "Czerniakowska 178a, 00-440 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-440"
+    },
+    "czerwona droga 6": {
+      "address": "Czerwona Droga 6, 02-496 Warszawa",
+      "district": "ursus",
+      "postcode": "02-496"
     },
     "czluchowska 25": {
       "address": "Człuchowska 25, 01-360 Warszawa",
@@ -228,6 +283,11 @@
       "address": "Emilii Plater 31, 00-688 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-688"
+    },
+    "foksal 1 4": {
+      "address": "Foksal 1/4, 00-366 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-366"
     },
     "foksal 11": {
       "address": "Foksal 11, 00-372 Warszawa",
@@ -282,6 +342,16 @@
       "district": "praga-poludnie",
       "postcode": "03-849"
     },
+    "grojecka 109": {
+      "address": "Grójecka 109, 02-120 Warszawa",
+      "district": "ochota",
+      "postcode": "02-120"
+    },
+    "grojecka 42": {
+      "address": "Grójecka 42, 02-320 Warszawa",
+      "district": "ochota",
+      "postcode": "02-320"
+    },
     "grojecka 65": {
       "address": "Grójecka 65, 02-094 Warszawa",
       "district": "ochota",
@@ -321,6 +391,11 @@
       "address": "Jana Pawła II 25, 05-077 Warszawa",
       "district": "wesola",
       "postcode": "05-077"
+    },
+    "jana pawla ii 36": {
+      "address": "Jana Pawła II 36, 00-141 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-141"
     },
     "jana zamoyskiego 20": {
       "address": "Jana Zamoyskiego 20, 03-801 Warszawa",
@@ -367,6 +442,11 @@
       "district": "srodmiescie",
       "postcode": "00-324"
     },
+    "keniga 14": {
+      "address": "Keniga 14, 02-495 Warszawa",
+      "district": "ursus",
+      "postcode": "02-495"
+    },
     "klosowa 6a": {
       "address": "Kłosowa 6A, 03-052 Warszawa",
       "district": "bialoleka",
@@ -376,6 +456,11 @@
       "address": "Kolegiacka 3, 02-960 Warszawa",
       "district": "wilanow",
       "postcode": "02-960"
+    },
+    "kolorowa 17": {
+      "address": "Kolorowa 17, 02-495 Warszawa",
+      "district": "ursus",
+      "postcode": "02-495"
     },
     "kolowa 20": {
       "address": "Kołowa 20, 03-536 Warszawa",
@@ -412,6 +497,11 @@
       "district": "wawer",
       "postcode": "04-519"
     },
+    "koszykowa 26 28": {
+      "address": "Koszykowa 26/28, 00-553 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-553"
+    },
     "koszykowa 34 50": {
       "address": "Koszykowa 34/50, 00-675 Warszawa",
       "district": "srodmiescie",
@@ -447,6 +537,11 @@
       "district": "srodmiescie",
       "postcode": "00-056"
     },
+    "ks j chroscickiego 2": {
+      "address": "ks. J. Chrościckiego 2, 02-421 Warszawa",
+      "district": "wlochy",
+      "postcode": "02-421"
+    },
     "ksiazkowa 9g": {
       "address": "Książkowa 9G, 03-134 Warszawa",
       "district": "bialoleka",
@@ -475,6 +570,11 @@
       "address": "Lucerny 13, 04-687 Warszawa",
       "district": "wawer",
       "postcode": "04-687"
+    },
+    "ludowa 4": {
+      "address": "Ludowa 4, 00-780 Warszawa",
+      "district": "mokotow",
+      "postcode": "00-780"
     },
     "ludwika narbutta 87 warsaw": {
       "address": "Ludwika Narbutta 87, 02-525, Warsaw",
@@ -511,10 +611,20 @@
       "district": "srodmiescie",
       "postcode": "00-554"
     },
+    "marszalkowska 55 73": {
+      "address": "Marszałkowska 55/73, 00-676 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-676"
+    },
     "marszalkowska 56": {
       "address": "Marszałkowska 56, 00-676 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-676"
+    },
+    "melsztynska 4 10": {
+      "address": "Melsztyńska 4/10, 02-537 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-537"
     },
     "michala spisaka": {
       "address": "Michała Spisaka, 02-495 Warszawa",
@@ -544,6 +654,11 @@
       "address": "Modzelewskiego 59, 02-679 Warszawa",
       "district": "mokotow",
       "postcode": "02-679"
+    },
+    "mozarta 1": {
+      "address": "Mozarta 1, 02-736 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-736"
     },
     "musee cantonal de design et d arts appliques contemporainsmusee cantonal de design et d arts appliques contemporains": {
       "address": "Musée cantonal de design et d’arts appliqués contemporainsMusée cantonal de design et d’arts appliqués contemporains",
@@ -664,6 +779,11 @@
       "district": "srodmiescie",
       "postcode": "00-027"
     },
+    "patriotow 44b": {
+      "address": "Patriotów 44B, 04-912 Warszawa",
+      "district": "wawer",
+      "postcode": "04-912"
+    },
     "pawla suzina 6": {
       "address": "Pawła Suzina 6, 01-586 Warszawa",
       "district": "zoliborz",
@@ -688,6 +808,11 @@
       "address": "pl. Defilad 1, 00-110 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-110"
+    },
+    "pl inwalidow 3": {
+      "address": "Pl. Inwalidów 3, 01-514 Warszawa",
+      "district": "zoliborz",
+      "postcode": "01-514"
     },
     "pl teatralny 3": {
       "address": "pl. Teatralny 3, 00-077 Warszawa",
@@ -732,6 +857,11 @@
       "address": "Płowiecka 77, 04-501 Warszawa",
       "district": "wawer",
       "postcode": "04-501"
+    },
+    "plutonu ak torpedy 47": {
+      "address": "Plutonu AK „Torpedy” 47, 02-495 Warszawa",
+      "district": "ursus",
+      "postcode": "02-495"
     },
     "podlesna 38": {
       "address": "Podleśna 38, 05-075 Warszawa",
@@ -905,15 +1035,39 @@
       "district": "mokotow",
       "postcode": "00-709"
     },
+    "sienna 82": {
+      "address": "Sienna 82, 00-815 Warszawa",
+      "district": "wola",
+      "postcode": "00-815"
+    },
+    "silnikowa 8a": {
+      "address": "Silnikowa 8a, 02-495 Warszawa",
+      "district": "ursus",
+      "postcode": "02-495"
+    },
+    "skarzynskiego 5": {
+      "address": "Skarżyńskiego 5, 02-377 Warszawa",
+      "district": "ochota",
+      "postcode": "02-377"
+    },
     "skoczylasa 9": {
       "address": "Skoczylasa 9, 03-470 Warszawa",
       "district": "praga-polnoc",
       "postcode": "03-470"
     },
+    "skwer ormianski": {
+      "address": "Skwer Ormiański",
+      "district": "mokotow"
+    },
     "slowackiego 19a": {
       "address": "Słowackiego 19a, 01-592 Warszawa",
       "district": "zoliborz",
       "postcode": "01-592"
+    },
+    "smiala 24": {
+      "address": "Śmiała 24, 01-523 Warszawa",
+      "district": "zoliborz",
+      "postcode": "01-523"
     },
     "smolenska 94": {
       "address": "Smoleńska 94, 03-528 Warszawa",
@@ -1045,6 +1199,11 @@
       "district": "ursus",
       "postcode": "02-495"
     },
+    "tuchlinska 2a": {
+      "address": "Tuchlińska 2a, 02-695 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-695"
+    },
     "tunelowa 2 warsaw": {
       "address": "Tunelowa 2, 01-221, Warsaw",
       "district": "wola",
@@ -1054,6 +1213,11 @@
       "address": "Twarda 64, 00-818 Warszawa",
       "district": "wola",
       "postcode": "00-818"
+    },
+    "tyniecka 40a": {
+      "address": "Tyniecka 40a, 02-621 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-621"
     },
     "ul 11 listopada 22": {
       "address": "ul. 11 listopada 22, 03-001, Warszawa",
@@ -1119,6 +1283,11 @@
       "district": "srodmiescie",
       "postcode": "00-327"
     },
+    "ul konopnickiej 6": {
+      "address": "ul. Konopnickiej 6, 00-491, Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-491"
+    },
     "ul konwiktorskiej 6": {
       "address": "ul. Konwiktorskiej 6",
       "district": "zoliborz"
@@ -1167,6 +1336,10 @@
       "district": "srodmiescie",
       "postcode": "00-330"
     },
+    "ul obozowa 60": {
+      "address": "ul. Obozowa 60",
+      "district": "wola"
+    },
     "ul pileckiego 122": {
       "address": "ul. Pileckiego 122, 02-781, Warszawa",
       "district": "ursynow",
@@ -1180,6 +1353,10 @@
       "address": "ul. Rozłogi 18, 01-310, Warszawa",
       "district": "bemowo",
       "postcode": "01-310"
+    },
+    "ul rtm w pileckiego 122": {
+      "address": "ul. rtm. W. Pileckiego 122",
+      "district": "ursynow"
     },
     "ul stefana batorego 10": {
       "address": "ul. Stefana Batorego 10, 02-591, Warszawa",
@@ -1222,7 +1399,7 @@
       "postcode": "00-279"
     },
     "ulica lazienkowska 6a hala torwar i": {
-      "address": "Ulica Łazienkowska 6A, Hala Torwar I",
+      "address": "Ulica Łazienkowska 6A; Hala Torwar I",
       "district": "srodmiescie"
     },
     "ulica lazienkowska 6a torwar i": {
@@ -1266,6 +1443,11 @@
       "address": "Walerego Sławka 2, 02-495 Warszawa",
       "district": "ursus",
       "postcode": "02-495"
+    },
+    "warecka 4 6": {
+      "address": "Warecka 4/6, 00-040 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-040"
     },
     "warsaw": {
       "address": "Warsaw",
@@ -1335,6 +1517,14 @@
       "district": "srodmiescie",
       "postcode": "00-390"
     },
+    "wypozyczalnia nr 28": {
+      "address": "Wypożyczalnia nr 28",
+      "district": "wlochy"
+    },
+    "wypozyczalnia nr 71": {
+      "address": "Wypożyczalnia nr 71",
+      "district": "wlochy"
+    },
     "wysockiego 11": {
       "address": "Wysockiego 11, 03-371 Warszawa",
       "district": "targowek",
@@ -1355,6 +1545,11 @@
       "district": "targowek",
       "postcode": "03-890"
     },
+    "zaulek zabczynskich": {
+      "address": "Zaułek Żabczyńskich, 03-917 Warszawa",
+      "district": "praga-poludnie",
+      "postcode": "03-917"
+    },
     "zeganska 1a": {
       "address": "Żegańska 1a, 04-713 Warszawa",
       "district": "wawer",
@@ -1370,7 +1565,7 @@
       "district": "srodmiescie"
     },
     "zlota 7 9": {
-      "address": "Złota 7/9, 00-019, Warszawa",
+      "address": "Złota 7/9, 00-019 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-019"
     },
@@ -1388,6 +1583,11 @@
       "address": "Złota 9, 02-089, Warsaw",
       "district": "srodmiescie",
       "postcode": "02-089"
+    },
+    "zulawskiego 4 6": {
+      "address": "Żuławskiego 4/6, 02-641 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-641"
     },
     "zwirki i wigury 99a": {
       "address": "Żwirki i Wigury 99a, 02-089 Warszawa",
@@ -1430,6 +1630,9 @@
     "00-029": {
       "district": "srodmiescie"
     },
+    "00-040": {
+      "district": "srodmiescie"
+    },
     "00-043": {
       "district": "srodmiescie"
     },
@@ -1467,6 +1670,9 @@
       "district": "srodmiescie"
     },
     "00-139": {
+      "district": "srodmiescie"
+    },
+    "00-141": {
       "district": "srodmiescie"
     },
     "00-144": {
@@ -1526,6 +1732,12 @@
     "00-330": {
       "district": "srodmiescie"
     },
+    "00-338": {
+      "district": "srodmiescie"
+    },
+    "00-366": {
+      "district": "srodmiescie"
+    },
     "00-372": {
       "district": "srodmiescie"
     },
@@ -1548,6 +1760,9 @@
       "district": "srodmiescie"
     },
     "00-411": {
+      "district": "srodmiescie"
+    },
+    "00-440": {
       "district": "srodmiescie"
     },
     "00-449": {
@@ -1575,6 +1790,9 @@
       "district": "srodmiescie"
     },
     "00-549": {
+      "district": "srodmiescie"
+    },
+    "00-553": {
       "district": "srodmiescie"
     },
     "00-554": {
@@ -1616,10 +1834,16 @@
     "00-709": {
       "district": "mokotow"
     },
+    "00-780": {
+      "district": "mokotow"
+    },
     "00-810": {
       "district": "wola"
     },
     "00-811": {
+      "district": "wola"
+    },
+    "00-815": {
       "district": "wola"
     },
     "00-818": {
@@ -1647,6 +1871,7 @@
     "01-003": {
       "district": "wola"
     },
+    "01-005": {},
     "01-006": {
       "district": "wola"
     },
@@ -1728,6 +1953,9 @@
     "01-492": {
       "district": "bemowo"
     },
+    "01-514": {
+      "district": "zoliborz"
+    },
     "01-518": {
       "district": "zoliborz"
     },
@@ -1735,6 +1963,9 @@
       "district": "zoliborz"
     },
     "01-521": {
+      "district": "zoliborz"
+    },
+    "01-523": {
       "district": "zoliborz"
     },
     "01-538": {
@@ -1753,6 +1984,9 @@
       "district": "bielany"
     },
     "01-772": {
+      "district": "zoliborz"
+    },
+    "01-780": {
       "district": "zoliborz"
     },
     "01-793": {
@@ -1791,6 +2025,9 @@
     "02-007": {
       "district": "srodmiescie"
     },
+    "02-017": {
+      "district": "ochota"
+    },
     "02-053": {
       "district": "ochota"
     },
@@ -1800,7 +2037,16 @@
     "02-094": {
       "district": "ochota"
     },
+    "02-120": {
+      "district": "ochota"
+    },
+    "02-132": {
+      "district": "ochota"
+    },
     "02-134": {
+      "district": "wlochy"
+    },
+    "02-154": {
       "district": "wlochy"
     },
     "02-222": {
@@ -1809,8 +2055,22 @@
     "02-315": {
       "district": "ochota"
     },
-    "02-421": {},
+    "02-320": {
+      "district": "ochota"
+    },
+    "02-377": {
+      "district": "ochota"
+    },
+    "02-421": {
+      "district": "wlochy"
+    },
+    "02-486": {
+      "district": "wlochy"
+    },
     "02-495": {
+      "district": "ursus"
+    },
+    "02-496": {
       "district": "ursus"
     },
     "02-502": {
@@ -1834,6 +2094,9 @@
     "02-525": {
       "district": "mokotow"
     },
+    "02-537": {
+      "district": "mokotow"
+    },
     "02-541": {},
     "02-548": {
       "district": "mokotow"
@@ -1841,13 +2104,31 @@
     "02-591": {
       "district": "mokotow"
     },
+    "02-621": {
+      "district": "mokotow"
+    },
+    "02-641": {
+      "district": "mokotow"
+    },
+    "02-650": {
+      "district": "mokotow"
+    },
+    "02-653": {
+      "district": "mokotow"
+    },
     "02-679": {
+      "district": "mokotow"
+    },
+    "02-695": {
       "district": "mokotow"
     },
     "02-697": {
       "district": "mokotow"
     },
     "02-707": {
+      "district": "mokotow"
+    },
+    "02-736": {
       "district": "mokotow"
     },
     "02-739": {
@@ -1874,6 +2155,9 @@
     },
     "02-838": {
       "district": "ursynow"
+    },
+    "02-940": {
+      "district": "mokotow"
     },
     "02-956": {
       "district": "wilanow"
@@ -1992,6 +2276,9 @@
     "03-890": {
       "district": "targowek"
     },
+    "03-917": {
+      "district": "praga-poludnie"
+    },
     "03-924": {
       "district": "praga-poludnie"
     },
@@ -2028,7 +2315,9 @@
     "04-860": {
       "district": "wawer"
     },
-    "04-912": {},
+    "04-912": {
+      "district": "wawer"
+    },
     "04-921": {
       "district": "wawer"
     },
@@ -2089,6 +2378,11 @@
       "district": "praga-polnoc",
       "name": "Teatr Baj"
     },
+    "bar motocyklowy 2 kola": {
+      "address": "Warsaw",
+      "district": "praga-polnoc",
+      "name": "Bar Motocyklowy 2 koła"
+    },
     "bardzo bardzo": {
       "address": "ul. Nowogrodzka 11, 00-513, Warszawa",
       "district": "srodmiescie",
@@ -2108,13 +2402,18 @@
       "district": "bemowo",
       "name": "Bemowskie Centrum Kultury"
     },
+    "biblioteka na koszykowej": {
+      "address": "Koszykowa 26/28, 00-553 Warszawa",
+      "district": "srodmiescie",
+      "name": "Biblioteka na Koszykowej"
+    },
     "biblioteka publiczna bemowo": {
       "address": "Powstańców Śląskich 17, 01-381 Warszawa",
       "district": "bemowo",
       "name": "Biblioteka Publiczna Bemowo"
     },
     "biblioteka publiczna bialoleka": {
-      "address": "Plac Światowida 3, 03-144 Warszawa",
+      "address": "Berensona 38, 03-287 Warszawa",
       "district": "bialoleka",
       "name": "Biblioteka Publiczna Białołęka"
     },
@@ -2123,15 +2422,47 @@
       "district": "bielany",
       "name": "Biblioteka Publiczna Bielany"
     },
+    "biblioteka publiczna mokotow": {
+      "address": "Al. Niepodległości 19, 02-653 Warszawa",
+      "district": "mokotow",
+      "name": "Biblioteka Publiczna Mokotów"
+    },
+    "biblioteka publiczna ochota": {
+      "address": "Grójecka 109, 02-120 Warszawa",
+      "district": "ochota",
+      "name": "Biblioteka Publiczna Ochota"
+    },
     "biblioteka publiczna praga polnoc": {
       "address": "Skoczylasa 9, 03-470 Warszawa",
       "district": "praga-polnoc",
       "name": "Biblioteka Publiczna Praga-Północ"
     },
+    "biblioteka publiczna rembertow": {
+      "district": "rembertow",
+      "name": "Biblioteka Publiczna Rembertów"
+    },
+    "biblioteka publiczna srodmiescie": {
+      "district": "srodmiescie",
+      "name": "Biblioteka Publiczna Śródmieście"
+    },
+    "biblioteka publiczna ursus": {
+      "address": "Keniga 14, 02-495 Warszawa",
+      "district": "ursus",
+      "name": "Biblioteka Publiczna Ursus"
+    },
+    "biblioteka publiczna wlochy": {
+      "address": "Wypożyczalnia nr 28",
+      "district": "wlochy",
+      "name": "Biblioteka Publiczna Włochy"
+    },
     "biblioteka publiczna wola": {
-      "address": "Chłodna 11, 00-891 Warszawa",
       "district": "wola",
       "name": "Biblioteka Publiczna Wola"
+    },
+    "biblioteka publiczna zoliborz": {
+      "address": "Słowackiego 19a, 01-592 Warszawa",
+      "district": "zoliborz",
+      "name": "Biblioteka Publiczna Żoliborz"
     },
     "biblioteka w wesolej": {
       "address": "Podleśna 38, 05-075 Warszawa",
@@ -2275,12 +2606,17 @@
       "name": "Dom Technika NOT"
     },
     "dorozkarnia": {
+      "address": "Siekierkowska 28, 00-709 Warszawa",
       "district": "mokotow",
       "name": "Dorożkarnia"
     },
     "dramatyczny": {
       "district": "srodmiescie",
       "name": "Teatr Dramatyczny"
+    },
+    "dzielnica bemowo": {
+      "district": "bemowo",
+      "name": "Dzielnica Bemowo"
     },
     "dzielnica bialoleka": {
       "district": "bialoleka",
@@ -2469,6 +2805,11 @@
       "district": "srodmiescie",
       "name": "Hala COS Torwar"
     },
+    "hala kolo osir wola": {
+      "address": "ul. Obozowa 60",
+      "district": "wola",
+      "name": "Hala \"KOŁO\" OSiR Wola"
+    },
     "hashtag lab": {
       "address": "Barska 29, 02-315 Warszawa",
       "district": "ochota",
@@ -2493,8 +2834,8 @@
       "name": "Instytut Fotografii Fort"
     },
     "instytut pileckiego": {
-      "address": "Krakowskie Przedmieście 11, 00-065 Warszawa",
-      "district": "srodmiescie",
+      "address": "Sienna 82, 00-815 Warszawa",
+      "district": "wola",
       "name": "Instytut Pileckiego"
     },
     "interpretacji zabytku": {
@@ -2547,7 +2888,6 @@
       "name": "Kino Cytadela"
     },
     "kino elektronik": {
-      "address": "Gen. Zajączka 7, 01-518 Warszawa",
       "district": "zoliborz",
       "name": "Kino Elektronik"
     },
@@ -2595,7 +2935,7 @@
       "name": "Klub Falcon"
     },
     "klub hybrydy": {
-      "address": "Złota 7/9, 00-019, Warszawa",
+      "address": "ul. Złota 7/9, 02-789, Warsaw",
       "district": "srodmiescie",
       "name": "Klub Hybrydy"
     },
@@ -2625,14 +2965,18 @@
       "name": "Klub Progresja"
     },
     "klub proxima": {
-      "address": "ul. Żwirki i Wigury 99a, 02-089, Warszawa",
+      "address": "Żwirki & Wigury 99A, 02-089, Warsaw",
       "district": "ochota",
-      "name": "Klub PROXIMA"
+      "name": "Klub Proxima"
     },
     "klub stodola": {
       "address": "ul. Stefana Batorego 10, 02-591, Warszawa",
       "district": "mokotow",
       "name": "Klub Stodoła"
+    },
+    "kolo osir wola": {
+      "district": "wola",
+      "name": "Hala \"KOŁO\" OSiR Wola"
     },
     "komedia": {
       "district": "zoliborz",
@@ -2643,7 +2987,6 @@
       "name": "Klub Komediowy"
     },
     "komuna warszawa": {
-      "address": "Emilii Plater 31, 00-688 Warszawa",
       "district": "srodmiescie",
       "name": "Komuna Warszawa"
     },
@@ -2710,7 +3053,7 @@
       "name": "Mastak"
     },
     "mazowiecki instytut kultury": {
-      "address": "Elektoralna 12, 00-139 Warszawa",
+      "address": "Foksal 1/4, 00-366 Warszawa",
       "district": "srodmiescie",
       "name": "Mazowiecki Instytut Kultury"
     },
@@ -3010,6 +3353,10 @@
       "district": "targowek",
       "name": "Teatr Rampa"
     },
+    "raster": {
+      "district": "wola",
+      "name": "Raster"
+    },
     "reddo warsaw": {
       "address": "Grzybowska 60, 00-844 Warszawa",
       "district": "wola",
@@ -3072,6 +3419,7 @@
       "name": "Spectra Art Space"
     },
     "stacja falenica": {
+      "address": "Patriotów 44B, 04-912 Warszawa",
       "district": "wawer",
       "name": "Stacja Falenica"
     },
@@ -3110,7 +3458,7 @@
       "name": "Teatr Studio"
     },
     "studio buffo": {
-      "address": "Konopnickiej 6, 00-491 Warszawa",
+      "address": "ul. Konopnickiej 6, 00-491, Warszawa",
       "district": "srodmiescie",
       "name": "Studio Buffo"
     },
@@ -3197,7 +3545,7 @@
       "name": "Teatr Muzyczny ROMA"
     },
     "teatr narodowy": {
-      "address": "Wierzbowa 3, 00-094 Warszawa",
+      "address": "pl. Teatralny 3, 00-077 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Narodowy"
     },
@@ -3295,9 +3643,9 @@
       "name": "UCK Alternatywy"
     },
     "ulica lazienkowska 6a hala torwar i": {
-      "address": "Ulica Łazienkowska 6A, Hala Torwar I",
+      "address": "Ulica Łazienkowska 6A; Hala Torwar I",
       "district": "srodmiescie",
-      "name": "Ulica Łazienkowska 6A, Hala Torwar I"
+      "name": "Ulica Łazienkowska 6A; Hala Torwar I"
     },
     "ulica lazienkowska 6a torwar i": {
       "address": "Ulica Łazienkowska 6A TORWAR I",
