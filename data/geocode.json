@@ -23,6 +23,12 @@
     "fetched_at": "2026-12-01",
     "query": "Falcon Klub Bilardowy, Myśliborska 114, 03-140 Warszawa, Warsaw, Warszawa"
   },
+  "fosa 3 02 768 warszawa": {
+    "display": "3, Fosa, Wysoki Ursynów, Stary Służew, Ursynów, Warszawa, województwo mazowieckie, 02-767, Polska",
+    "district": "ursynow",
+    "fetched_at": "2026-12-07",
+    "query": "Fosa 3, 02-768, Warszawa"
+  },
   "klub hybrydy ul zlota 7 9 02 789 warsaw warszawa": {
     "display": "",
     "district": null,
@@ -98,7 +104,7 @@
   "ulica lazienkowska 6a warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-04",
+    "fetched_at": "2026-12-07",
     "query": "Ulica Łazienkowska 6A, Warszawa, Polska"
   },
   "ulica obroncow tobruku 40 warszawa polska": {
@@ -106,6 +112,12 @@
     "district": null,
     "fetched_at": "2026-12-04",
     "query": "Ulica Obrońców Tobruku 40, Warszawa, Polska"
+  },
+  "ulice karowa browarna furmanska warszawa polska": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-07",
+    "query": "Ulice: Karowa, Browarna, Furmańska, Warszawa, Polska"
   },
   "voodoo warsaw warszawa": {
     "display": "VooDoo Club, 48A, Aleja Prymasa Tysiąclecia, Odolany, Wola, Warszawa, województwo mazowieckie, 01-242, Polska",
