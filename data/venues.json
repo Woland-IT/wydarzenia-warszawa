@@ -90,6 +90,11 @@
       "district": "srodmiescie",
       "postcode": "00-144"
     },
+    "al ujazdowskie 45": {
+      "address": "Al. Ujazdowskie 45, 00-536 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-536"
+    },
     "al zjednoczenia 19": {
       "address": "Al. Zjednoczenia 19, 01-829 Warszawa",
       "district": "bielany",
@@ -165,6 +170,11 @@
       "district": "bialoleka",
       "postcode": "03-287"
     },
+    "biskupia 50": {
+      "address": "Biskupia 50, 04-216 Warszawa",
+      "district": "praga-poludnie",
+      "postcode": "04-216"
+    },
     "bliska 12": {
       "address": "Bliska 12, 03-804 Warszawa",
       "district": "praga-poludnie",
@@ -215,6 +225,10 @@
       "district": "srodmiescie",
       "postcode": "00-286"
     },
+    "bud 56": {
+      "address": "bud. 56",
+      "district": "rembertow"
+    },
     "bukietowa 4a": {
       "address": "Bukietowa 4a, 02-650 Warszawa",
       "district": "mokotow",
@@ -264,6 +278,11 @@
       "address": "Dąbrowskiego 81, 02-503 Warszawa",
       "district": "mokotow",
       "postcode": "02-503"
+    },
+    "dabrowszczakow 2": {
+      "address": "Dąbrowszczaków 2, 03-474 Warszawa",
+      "district": "praga-polnoc",
+      "postcode": "03-474"
     },
     "dewajtis 3": {
       "address": "Dewajtis 3, 01-815 Warszawa",
@@ -567,6 +586,11 @@
       "district": "srodmiescie",
       "postcode": "00-322"
     },
+    "krasnobrodzka 11": {
+      "address": "Krasnobrodzka 11, 03-214 Warszawa",
+      "district": "targowek",
+      "postcode": "03-214"
+    },
     "kredytowa 1": {
       "address": "Kredytowa 1, 00-056 Warszawa",
       "district": "srodmiescie",
@@ -665,6 +689,11 @@
       "address": "Marszałkowska 8, 00-590 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-590"
+    },
+    "mazowiecka 11a": {
+      "address": "Mazowiecka 11A, 00-052 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-052"
     },
     "meissnera 5": {
       "address": "Meissnera 5, 03-982 Warszawa",
@@ -865,7 +894,7 @@
       "postcode": "00-265"
     },
     "pl defilad 1": {
-      "address": "pl. Defilad 1, 00-110 Warszawa",
+      "address": "Pl. Defilad 1, 00-110 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-110"
     },
@@ -972,6 +1001,11 @@
       "district": "bemowo",
       "postcode": "01-381"
     },
+    "pradzynskiego 12 14": {
+      "address": "Prądzyńskiego 12/14, 01-222 Warszawa",
+      "district": "wola",
+      "postcode": "01-222"
+    },
     "pradzynskiego 12 14 warsaw": {
       "address": "Prądzyńskiego 12/14, 01-222, Warsaw",
       "district": "wola",
@@ -1049,6 +1083,11 @@
     },
     "rozana 16": {
       "address": "Różana 16, 02-548 Warszawa",
+      "district": "mokotow",
+      "postcode": "02-548"
+    },
+    "rozana 8": {
+      "address": "Różana 8, 02-548 Warszawa",
       "district": "mokotow",
       "postcode": "02-548"
     },
@@ -1253,6 +1292,10 @@
       "district": "srodmiescie",
       "postcode": "00-266"
     },
+    "szanajcy 17 19": {
+      "address": "Szanajcy 17/19",
+      "district": "praga-polnoc"
+    },
     "szegedynska 13a": {
       "address": "Szegedyńska 13a, 01-957 Warszawa",
       "district": "bielany",
@@ -1452,6 +1495,10 @@
       "district": "srodmiescie",
       "postcode": "00-043"
     },
+    "ul wiertniczej 26a": {
+      "address": "ul. Wiertniczej 26A",
+      "district": "wilanow"
+    },
     "ul wysockiego 11": {
       "address": "ul. Wysockiego 11, 03-371, Warszawa",
       "district": "targowek",
@@ -1487,6 +1534,10 @@
       "district": "srodmiescie",
       "postcode": "00-279"
     },
+    "ulica i pradzynskiego 12 14 expo xxi": {
+      "address": "Ulica I. Prądzyńskiego 12/14, EXPO XXI",
+      "district": "wola"
+    },
     "ulica lazienkowska 6a hala torwar i": {
       "address": "Ulica Łazienkowska 6A; Hala Torwar I",
       "district": "srodmiescie"
@@ -1502,6 +1553,10 @@
     "ulica obozowa 60 hala kolo": {
       "address": "Ulica Obozowa 60, Hala Koło",
       "district": "wola"
+    },
+    "ulica rtm w pileckiego 122 arena ursynow": {
+      "address": "Ulica rtm. W. Pileckiego 122, Arena Ursynów",
+      "district": "ursynow"
     },
     "ulica rtm w pileckiego 122 hala arena ursynow": {
       "address": "Ulica rtm. W. Pileckiego 122 Hala Arena Ursynów",
@@ -1610,6 +1665,11 @@
       "district": "srodmiescie",
       "postcode": "00-390"
     },
+    "wybrzeze kosciuszkowskie 35": {
+      "address": "Wybrzeże Kościuszkowskie 35, 00-379 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-379"
+    },
     "wypozyczalnia nr 28": {
       "address": "Wypożyczalnia nr 28",
       "district": "wlochy"
@@ -1632,6 +1692,10 @@
       "address": "Zagłoby 17, 02-495 Warszawa",
       "district": "ursus",
       "postcode": "02-495"
+    },
+    "zamek krolewski na waweluzamek krolewski na wawelu": {
+      "address": "Zamek Królewski na WaweluZamek Królewski na Wawelu",
+      "district": "srodmiescie"
     },
     "zamkowa 8": {
       "address": "Zamkowa 8, 03-890 Warszawa",
@@ -1736,6 +1800,9 @@
       "district": "srodmiescie"
     },
     "00-043": {
+      "district": "srodmiescie"
+    },
+    "00-052": {
       "district": "srodmiescie"
     },
     "00-056": {
@@ -1858,6 +1925,9 @@
     "00-378": {
       "district": "srodmiescie"
     },
+    "00-379": {
+      "district": "srodmiescie"
+    },
     "00-380": {
       "district": "srodmiescie"
     },
@@ -1900,10 +1970,15 @@
     "00-495": {
       "district": "srodmiescie"
     },
+    "00-496": {},
+    "00-497": {},
     "00-513": {
       "district": "srodmiescie"
     },
     "00-515": {
+      "district": "srodmiescie"
+    },
+    "00-536": {
       "district": "srodmiescie"
     },
     "00-549": {
@@ -2188,6 +2263,7 @@
     "02-320": {
       "district": "ochota"
     },
+    "02-323": {},
     "02-377": {
       "district": "ochota"
     },
@@ -2337,7 +2413,9 @@
     "03-203": {
       "district": "targowek"
     },
-    "03-214": {},
+    "03-214": {
+      "district": "targowek"
+    },
     "03-216": {
       "district": "praga-polnoc"
     },
@@ -2368,7 +2446,9 @@
     "03-470": {
       "district": "praga-polnoc"
     },
-    "03-474": {},
+    "03-474": {
+      "district": "praga-polnoc"
+    },
     "03-528": {
       "district": "targowek"
     },
@@ -2417,6 +2497,7 @@
     "03-890": {
       "district": "targowek"
     },
+    "03-901": {},
     "03-917": {
       "district": "praga-poludnie"
     },
@@ -2435,7 +2516,9 @@
     "04-088": {
       "district": "praga-poludnie"
     },
-    "04-216": {},
+    "04-216": {
+      "district": "praga-poludnie"
+    },
     "04-267": {
       "district": "rembertow"
     },
@@ -2503,6 +2586,10 @@
       "district": "srodmiescie",
       "name": "AfterDark Club Stereo"
     },
+    "akademii sztuki wojennej": {
+      "district": "rembertow",
+      "name": "Klub Akademii Sztuki Wojennej"
+    },
     "arena ursynow": {
       "address": "ul. Pileckiego 122, 02-781, Warszawa",
       "district": "ursynow",
@@ -2511,6 +2598,10 @@
     "ateneum": {
       "district": "srodmiescie",
       "name": "Teatr Ateneum"
+    },
+    "ateneum scena 20": {
+      "district": "srodmiescie",
+      "name": "Teatr Ateneum – Scena 20"
     },
     "aula krysztalowa sggw nowoursynowska 166 bud nr 9": {
       "district": "ursynow",
@@ -2535,6 +2626,10 @@
       "district": "praga-polnoc",
       "name": "Teatr Baj"
     },
+    "bankowo finansowe": {
+      "district": "srodmiescie",
+      "name": "Centrum Bankowo-Finansowe"
+    },
     "bar motocyklowy 2 kola": {
       "address": "Warsaw",
       "district": "praga-polnoc",
@@ -2549,6 +2644,11 @@
       "address": "Wybrzeże Kościuszkowskie 2, 00-390 Warszawa",
       "district": "srodmiescie",
       "name": "Barka Kaskada"
+    },
+    "barstudio": {
+      "address": "Pl. Defilad 1, 00-110 Warszawa",
+      "district": "srodmiescie",
+      "name": "barStudio"
     },
     "bd brain damage": {
       "district": "mokotow",
@@ -2588,6 +2688,10 @@
       "district": "ursynow",
       "name": "Bez Słowa"
     },
+    "biblioteka dla dzieci i mlodziezy nr xxxii": {
+      "district": "mokotow",
+      "name": "Biblioteka dla Dzieci i Młodzieży nr XXXII"
+    },
     "biblioteka na koszykowej": {
       "address": "Koszykowa 26/28, 00-553 Warszawa",
       "district": "srodmiescie",
@@ -2607,7 +2711,12 @@
       "district": "bemowo",
       "name": "Biblioteka Publiczna Bemowo – MAL Spotykalnia (Galeria Bemowo)"
     },
+    "biblioteka publiczna bemowo ul konarskiego 6": {
+      "district": "bemowo",
+      "name": "Biblioteka Publiczna Bemowo – ul. Konarskiego 6"
+    },
     "biblioteka publiczna bemowo wypozyczalnia nr 113": {
+      "address": "Powstańców Śląskich 108a, 01-466 Warszawa",
       "district": "bemowo",
       "name": "Biblioteka Publiczna Bemowo – Wypożyczalnia nr 113"
     },
@@ -2644,6 +2753,11 @@
       "address": "van Gogha 1, 03-188 Warszawa",
       "district": "bialoleka",
       "name": "Biblioteka Publiczna Białołęka – Czytelnia Naukowa Nr XX"
+    },
+    "biblioteka publiczna bialoleka ul antalla 5": {
+      "address": "Antalla 5, 03-126 Warszawa",
+      "district": "bialoleka",
+      "name": "Biblioteka Publiczna Białołęka – ul. Antalla 5"
     },
     "biblioteka publiczna bialoleka wypozyczalnia nr 124 zielona": {
       "address": "Berensona 38, 03-287 Warszawa",
@@ -2690,6 +2804,7 @@
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Romaszewskiego"
     },
     "biblioteka publiczna bielany biblioteka przy rudzkiej": {
+      "address": "Rudzka 12, 01-689 Warszawa",
       "district": "bielany",
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Rudzkiej"
     },
@@ -2707,6 +2822,11 @@
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów"
     },
+    "biblioteka publiczna mokotow al niepodleglosci 19": {
+      "address": "Al. Niepodległości 19, 02-653 Warszawa",
+      "district": "mokotow",
+      "name": "Biblioteka Publiczna Mokotów – Al. Niepodległości 19"
+    },
     "biblioteka publiczna mokotow biblioteka dla dzieci i mlodziezy nr xxxi": {
       "address": "Tyniecka 40a, 02-621 Warszawa",
       "district": "mokotow",
@@ -2721,6 +2841,11 @@
       "address": "Melsztyńska 4/10, 02-537 Warszawa",
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów – Biblioteka nr XXX"
+    },
+    "biblioteka publiczna mokotow ul ludowa 4": {
+      "address": "Ludowa 4, 00-780 Warszawa",
+      "district": "mokotow",
+      "name": "Biblioteka Publiczna Mokotów – ul. Ludowa 4"
     },
     "biblioteka publiczna mokotow wypozyczalnia i czytelnia nr xxi": {
       "address": "Bukietowa 4a, 02-650 Warszawa",
@@ -2738,7 +2863,6 @@
       "name": "Biblioteka Publiczna Mokotów – Wypożyczalnia nr 140"
     },
     "biblioteka publiczna mokotow wypozyczalnia nr 20": {
-      "address": "Żuławskiego 4/6, 02-641 Warszawa",
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów – Wypożyczalnia nr 20"
     },
@@ -2757,6 +2881,7 @@
       "name": "Biblioteka Publiczna Ochota – Biblioteka „Piątka”"
     },
     "biblioteka publiczna ochota biblioteka przy baleya": {
+      "address": "Baleya 9, 02-132 Warszawa",
       "district": "ochota",
       "name": "Biblioteka Publiczna Ochota – Biblioteka „Przy Baleya”"
     },
@@ -2778,6 +2903,15 @@
       "district": "praga-polnoc",
       "name": "Biblioteka Publiczna Praga-Północ"
     },
+    "biblioteka publiczna praga polnoc siedziba glowna": {
+      "address": "Skoczylasa 9, 03-470 Warszawa",
+      "district": "praga-polnoc",
+      "name": "Biblioteka Publiczna Praga-Północ – siedziba główna"
+    },
+    "biblioteka publiczna praga polnoc ul radzyminska 50": {
+      "district": "praga-polnoc",
+      "name": "Biblioteka Publiczna Praga-Północ – ul. Radzymińska 50"
+    },
     "biblioteka publiczna praga polnoc wypozyczalnia dla doroslych i mlodziezy nr 4": {
       "address": "Radzymińska 50, 03-752 Warszawa",
       "district": "praga-polnoc",
@@ -2793,6 +2927,7 @@
       "name": "Biblioteka Publiczna Praga-Południe"
     },
     "biblioteka publiczna praga poludnie biblioteka przy biskupiej 50": {
+      "address": "Biskupia 50, 04-216 Warszawa",
       "district": "praga-poludnie",
       "name": "Biblioteka Publiczna Praga-Południe – Biblioteka przy Biskupiej 50"
     },
@@ -2801,8 +2936,12 @@
       "district": "praga-poludnie",
       "name": "Biblioteka Publiczna Praga-Południe – Biblioteka przy Meissnera 5"
     },
+    "biblioteka publiczna praga poludnie biblioteka przy nowaka jezioranskiego 24": {
+      "address": "Nowaka-Jeziorańskiego 24, 03-982 Warszawa",
+      "district": "praga-poludnie",
+      "name": "Biblioteka Publiczna Praga-Południe – Biblioteka przy Nowaka-Jeziorańskiego 24"
+    },
     "biblioteka publiczna praga poludnie wypozyczalnia nr 78": {
-      "address": "Majdańska 5, 04-088 Warszawa",
       "district": "praga-poludnie",
       "name": "Biblioteka Publiczna Praga-Południe – Wypożyczalnia nr 78"
     },
@@ -2815,9 +2954,13 @@
       "name": "Biblioteka Publiczna Śródmieście"
     },
     "biblioteka publiczna srodmiescie czytelnia naukowa nr vii": {
-      "address": "Świętojańska 5, 00-266 Warszawa",
       "district": "srodmiescie",
       "name": "Biblioteka Publiczna Śródmieście – Czytelnia Naukowa nr VII"
+    },
+    "biblioteka publiczna srodmiescie ul browarna 4": {
+      "address": "Browarna 4, 00-338 Warszawa",
+      "district": "srodmiescie",
+      "name": "Biblioteka Publiczna Śródmieście – ul. Browarna 4"
     },
     "biblioteka publiczna srodmiescie wypozyczalnia dla doroslych i mlodziezy nr 67": {
       "address": "Browarna 4, 00-338 Warszawa",
@@ -2830,6 +2973,7 @@
       "name": "Biblioteka Publiczna Śródmieście – Wypożyczalnia nr 7"
     },
     "biblioteka publiczna srodmiescie wypozyczalnia nr 97": {
+      "address": "Czerniakowska 178a, 00-440 Warszawa",
       "district": "srodmiescie",
       "name": "Biblioteka Publiczna Śródmieście – Wypożyczalnia nr 97"
     },
@@ -2876,6 +3020,11 @@
       "address": "Al. Jerozolimskie 200, 02-486 Warszawa",
       "district": "wlochy",
       "name": "Biblioteka Publiczna Włochy – Wypożyczalnia nr 17"
+    },
+    "biblioteka publiczna wlochy wypozyczalnia nr 28": {
+      "address": "1 Sierpnia 36a, 02-134 Warszawa",
+      "district": "wlochy",
+      "name": "Biblioteka Publiczna Włochy – Wypożyczalnia nr 28"
     },
     "biblioteka publiczna wlochy wypozyczalnia nr 71": {
       "address": "Astronautów 1, 02-154 Warszawa",
@@ -2950,6 +3099,15 @@
       "district": "zoliborz",
       "name": "Biblioteka Publiczna Żoliborz – Czytelnia Naukowa nr XVI"
     },
+    "biblioteka publiczna zoliborz ul broniewskiego 9a": {
+      "district": "zoliborz",
+      "name": "Biblioteka Publiczna Żoliborz – ul. Broniewskiego 9a"
+    },
+    "biblioteka publiczna zoliborz ul smiala 24": {
+      "address": "Śmiała 24, 01-523 Warszawa",
+      "district": "zoliborz",
+      "name": "Biblioteka Publiczna Żoliborz – ul. Śmiała 24"
+    },
     "biblioteka publiczna zoliborz wypozyczalnia nr 13": {
       "district": "zoliborz",
       "name": "Biblioteka Publiczna Żoliborz – Wypożyczalnia nr 13"
@@ -2959,12 +3117,16 @@
       "district": "zoliborz",
       "name": "Biblioteka Publiczna Żoliborz – Wypożyczalnia nr 138"
     },
+    "biblioteka publiczna zoliborz wypozyczalnia nr 16": {
+      "address": "Słowackiego 19a, 01-592 Warszawa",
+      "district": "zoliborz",
+      "name": "Biblioteka Publiczna Żoliborz – Wypożyczalnia nr 16"
+    },
     "biblioteka w wesolej": {
       "district": "wesola",
       "name": "Biblioteka w Wesołej"
     },
     "biblioteka w wesolej biblioteka glowna": {
-      "address": "1 Praskiego Pułku 31, 05-075 Warszawa",
       "district": "wesola",
       "name": "Biblioteka w Wesołej – Biblioteka Główna"
     },
@@ -3018,6 +3180,10 @@
       "district": "srodmiescie",
       "name": "Teatr Capitol – Scena Foksal"
     },
+    "centrum bankowo finansowe": {
+      "district": "srodmiescie",
+      "name": "Centrum Bankowo-Finansowe"
+    },
     "centrum e10": {
       "address": "ul. Elektronowa 10, 03-219, Warszawa",
       "district": "targowek",
@@ -3038,7 +3204,6 @@
       "name": "Centrum Kultury Ursus"
     },
     "centrum kultury ursus acherowka": {
-      "address": "Walerego Sławka 2, 02-495 Warszawa",
       "district": "ursus",
       "name": "Centrum Kultury Ursus – Acherówka"
     },
@@ -3135,6 +3300,7 @@
       "name": "DK Praga – Pałacyk Konopackiego"
     },
     "dk praga siedziba glowna": {
+      "address": "Dąbrowszczaków 2, 03-474 Warszawa",
       "district": "praga-polnoc",
       "name": "DK Praga – siedziba główna"
     },
@@ -3227,6 +3393,15 @@
       "district": "mokotow",
       "name": "Dorożkarnia"
     },
+    "dosir": {
+      "address": "Szanajcy 17/19",
+      "district": "praga-polnoc",
+      "name": "DOSiR"
+    },
+    "dowodztwa garnizonu warszawa": {
+      "district": "mokotow",
+      "name": "Klub Dowództwa Garnizonu Warszawa"
+    },
     "dramatyczny": {
       "district": "srodmiescie",
       "name": "Teatr Dramatyczny"
@@ -3250,6 +3425,10 @@
     "dzielnica ochota": {
       "district": "ochota",
       "name": "Dzielnica Ochota"
+    },
+    "dzielnica praga polnoc": {
+      "district": "praga-polnoc",
+      "name": "Dzielnica Praga-Północ"
     },
     "dzielnica rembertow": {
       "district": "rembertow",
@@ -3429,6 +3608,11 @@
       "district": "wola",
       "name": "Hala \"KOŁO\" OSiR Wola"
     },
+    "hala sportowa centrum sportu wilanow": {
+      "address": "ul. Wiertniczej 26A",
+      "district": "wilanow",
+      "name": "hala sportowa Centrum Sportu Wilanów"
+    },
     "hashtag lab": {
       "address": "Barska 29, 02-315 Warszawa",
       "district": "ochota",
@@ -3447,6 +3631,10 @@
       "address": "ul. 11 Listopada 22, 03-436, Warsaw",
       "district": "praga-polnoc",
       "name": "Hydrozagadka"
+    },
+    "import export": {
+      "district": "srodmiescie",
+      "name": "IMPORT EXPORT"
     },
     "instytut fotografii fort": {
       "district": "mokotow",
@@ -3549,6 +3737,15 @@
       "district": "srodmiescie",
       "name": "Kinoteka"
     },
+    "klub akademii sztuki wojennej": {
+      "address": "bud. 56",
+      "district": "rembertow",
+      "name": "Klub Akademii Sztuki Wojennej"
+    },
+    "klub dowodztwa garnizonu warszawa": {
+      "district": "mokotow",
+      "name": "Klub Dowództwa Garnizonu Warszawa"
+    },
     "klub falcon": {
       "address": "Książkowa 9G, 03-134 Warszawa",
       "district": "bialoleka",
@@ -3589,6 +3786,11 @@
       "district": "ochota",
       "name": "Klub Proxima"
     },
+    "klub spatif": {
+      "address": "Al. Ujazdowskie 45, 00-536 Warszawa",
+      "district": "srodmiescie",
+      "name": "Klub SPATiF"
+    },
     "klub stodola": {
       "address": "ul. Stefana Batorego 10, 02-591, Warszawa",
       "district": "mokotow",
@@ -3609,6 +3811,14 @@
     "komuna warszawa": {
       "district": "srodmiescie",
       "name": "Komuna Warszawa"
+    },
+    "kosciol matki bozej anielskiej": {
+      "district": "mokotow",
+      "name": "Kościół Matki Bożej Anielskiej"
+    },
+    "kosciol ojcow bernardynow sw jana z dukli": {
+      "district": "mokotow",
+      "name": "Kościół Ojców Bernardynów św. Jana z Dukli"
     },
     "krolewski w starej oranzerii": {
       "district": "srodmiescie",
@@ -3748,6 +3958,7 @@
       "name": "Mise en gallery"
     },
     "monkey love": {
+      "address": "Bulwar Flotylii Pińskiej 1a, 00-468 Warszawa",
       "district": "srodmiescie",
       "name": "Monkey Love"
     },
@@ -3779,7 +3990,28 @@
       "district": "targowek",
       "name": "Multibiblioteka Targówek – Czytelnia Naukowa nr I"
     },
+    "multibiblioteka targowek ul bazylianska 6": {
+      "address": "Bazyliańska 6, 03-203 Warszawa",
+      "district": "targowek",
+      "name": "Multibiblioteka Targówek – ul. Bazyliańska 6"
+    },
+    "multibiblioteka targowek ul krasnobrodzka 11": {
+      "address": "Krasnobrodzka 11, 03-214 Warszawa",
+      "district": "targowek",
+      "name": "Multibiblioteka Targówek – ul. Krasnobrodzka 11"
+    },
+    "multibiblioteka targowek ul radzyminska 121": {
+      "address": "Radzymińska 121, 03-549 Warszawa",
+      "district": "targowek",
+      "name": "Multibiblioteka Targówek – ul. Radzymińska 121"
+    },
+    "multibiblioteka targowek ul sw wincentego 85": {
+      "address": "św. Wincentego 85, 03-291 Warszawa",
+      "district": "targowek",
+      "name": "Multibiblioteka Targówek – ul. św. Wincentego 85"
+    },
     "multibiblioteka targowek wilnoteka wypozyczalnia nr 49": {
+      "address": "Zamkowa 8, 03-890 Warszawa",
       "district": "targowek",
       "name": "Multibiblioteka Targówek – Wilnoteka (Wypożyczalnia nr 49)"
     },
@@ -3875,6 +4107,10 @@
       "district": "srodmiescie",
       "name": "Teatr Muzyczny Roma"
     },
+    "mysia 3": {
+      "district": "srodmiescie",
+      "name": "Mysia 3"
+    },
     "narodowy": {
       "district": "srodmiescie",
       "name": "Teatr Narodowy"
@@ -3922,7 +4158,16 @@
       "district": "wlochy",
       "name": "Okęcka Sala Widowiskowa"
     },
+    "olszewski": {
+      "district": "srodmiescie",
+      "name": "OLSZEWSKI"
+    },
+    "orlen narodowy": {
+      "district": "praga-poludnie",
+      "name": "Orlen Narodowy"
+    },
     "osrodek kultury ochoty": {
+      "address": "Grójecka 79, 02-094 Warszawa",
       "district": "ochota",
       "name": "Ośrodek Kultury Ochoty"
     },
@@ -3930,6 +4175,10 @@
       "address": "Ośrodek Działań Twórczych „Pogodna”",
       "district": "wesola",
       "name": "Ośrodek Kultury Wesoła"
+    },
+    "osrodek kultury wesola clxiii liceum ogolnoksztalcace im czeslawa niemena": {
+      "district": "wesola",
+      "name": "Ośrodek Kultury Wesoła – CLXIII Liceum Ogólnokształcące im. Czesława Niemena"
     },
     "osrodek kultury wesola osrodek dzialan tworczych pogodna": {
       "address": "Jana Pawła II 25, 05-077 Warszawa",
@@ -4085,9 +4334,13 @@
       "name": "Przestrzeń Muzyki Współczesnej Hashtag Lab"
     },
     "punkt biblioteczny nr 45 skwer ormianski": {
-      "address": "Skwer Ormiański",
       "district": "mokotow",
       "name": "Punkt Biblioteczny nr 45, Skwer Ormiański"
+    },
+    "punkt biblioteczny nr 45 skwer ormianski skwer ormianski": {
+      "address": "Skwer Ormiański",
+      "district": "mokotow",
+      "name": "Punkt Biblioteczny nr 45, Skwer Ormiański, Skwer Ormiański"
     },
     "rampa": {
       "district": "targowek",
@@ -4122,6 +4375,7 @@
       "name": "Salon Akademii ASP"
     },
     "salto bar": {
+      "address": "Sady Żoliborskie 4, 01-772 Warszawa",
       "district": "zoliborz",
       "name": "Salto bar"
     },
@@ -4139,6 +4393,11 @@
       "district": "praga-polnoc",
       "name": "Sektor 6D"
     },
+    "sensorysie": {
+      "address": "Różana 8, 02-548 Warszawa",
+      "district": "mokotow",
+      "name": "Sensorysie"
+    },
     "sinfonia varsovia": {
       "address": "Grochowska 272, 03-849 Warszawa",
       "district": "praga-poludnie",
@@ -4153,9 +4412,17 @@
       "district": "srodmiescie",
       "name": "Smolna 38"
     },
+    "spatif": {
+      "district": "srodmiescie",
+      "name": "Klub SPATiF"
+    },
     "spectra art space": {
       "district": "mokotow",
       "name": "Spectra Art Space"
+    },
+    "sportowa centrum sportu wilanow": {
+      "district": "wilanow",
+      "name": "hala sportowa Centrum Sportu Wilanów"
     },
     "stacja falenica": {
       "address": "Patriotów 44B, 04-912 Warszawa",
@@ -4233,6 +4500,11 @@
       "address": "Jaracza 2, 00-378 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Ateneum"
+    },
+    "teatr ateneum scena 20": {
+      "address": "Wybrzeże Kościuszkowskie 35, 00-379 Warszawa",
+      "district": "srodmiescie",
+      "name": "Teatr Ateneum – Scena 20"
     },
     "teatr baj": {
       "address": "Jagiellońska 28, 03-719 Warszawa",
@@ -4398,6 +4670,11 @@
       "district": "ursynow",
       "name": "UCK Alternatywy"
     },
+    "ulica i pradzynskiego 12 14 expo xxi": {
+      "address": "Ulica I. Prądzyńskiego 12/14, EXPO XXI",
+      "district": "wola",
+      "name": "Ulica I. Prądzyńskiego 12/14, EXPO XXI"
+    },
     "ulica lazienkowska 6a hala torwar i": {
       "address": "Ulica Łazienkowska 6A; Hala Torwar I",
       "district": "srodmiescie",
@@ -4417,6 +4694,11 @@
       "address": "Ulica Obozowa 60, Hala Koło",
       "district": "wola",
       "name": "Ulica Obozowa 60, Hala Koło"
+    },
+    "ulica rtm w pileckiego 122 arena ursynow": {
+      "address": "Ulica rtm. W. Pileckiego 122, Arena Ursynów",
+      "district": "ursynow",
+      "name": "Ulica rtm. W. Pileckiego 122, Arena Ursynów"
     },
     "ulica rtm w pileckiego 122 hala arena ursynow": {
       "address": "Ulica rtm. W. Pileckiego 122 Hala Arena Ursynów",
@@ -4505,6 +4787,11 @@
       "district": "wawer",
       "name": "Wawerskie Centrum Kultury – Wawerska Strefa Kultury"
     },
+    "wawerskie centrum kultury wawerska strefa kultury miedzylesie": {
+      "address": "Żegańska 1a, 04-713 Warszawa",
+      "district": "wawer",
+      "name": "Wawerskie Centrum Kultury – Wawerska Strefa Kultury (Międzylesie)"
+    },
     "wck wola": {
       "district": "wola",
       "name": "WCK Wola"
@@ -4546,7 +4833,6 @@
       "name": "Dom Kultury Wygoda"
     },
     "zacheta": {
-      "address": "Musée cantonal de design et d’arts appliqués contemporainsMusée cantonal de design et d’arts appliqués contemporains",
       "district": "srodmiescie",
       "name": "Zachęta"
     },
@@ -4555,6 +4841,7 @@
       "name": "Zamek Królewski"
     },
     "zielna 39": {
+      "address": "Zielna 39",
       "district": "srodmiescie",
       "name": "Zielna 39"
     },
@@ -4563,6 +4850,7 @@
       "name": "Żoliborski Dom Kultury"
     },
     "zoliborski dom kultury centrum lokalne zoliborz": {
+      "address": "Rydygiera 6b, 01-793 Warszawa",
       "district": "zoliborz",
       "name": "Żoliborski Dom Kultury – Centrum Lokalne Żoliborz"
     },

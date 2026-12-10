@@ -101,22 +101,28 @@
     "fetched_at": "2026-12-01",
     "query": "Teatr Scena Współczesna, al. Jerozolimskie 181 (wejście b1), 02-222, Warszawa, Warszawa"
   },
+  "ulica lazienkowska 3 stadion legii warszawa": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-10",
+    "query": "Ulica Łazienkowska 3, Stadion Legii Warszawa"
+  },
   "ulica lazienkowska 6a warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-07",
+    "fetched_at": "2026-12-10",
     "query": "Ulica Łazienkowska 6A, Warszawa, Polska"
   },
   "ulica obroncow tobruku 40 warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-04",
+    "fetched_at": "2026-12-10",
     "query": "Ulica Obrońców Tobruku 40, Warszawa, Polska"
   },
   "ulice karowa browarna furmanska warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-07",
+    "fetched_at": "2026-12-10",
     "query": "Ulice: Karowa, Browarna, Furmańska, Warszawa, Polska"
   },
   "voodoo warsaw warszawa": {
