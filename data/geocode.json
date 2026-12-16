@@ -110,7 +110,7 @@
   "ulica lazienkowska 6a warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-13",
+    "fetched_at": "2026-12-16",
     "query": "Ulica Łazienkowska 6A, Warszawa, Polska"
   },
   "ulica obroncow tobruku 40 warszawa polska": {
@@ -136,5 +136,11 @@
     "district": null,
     "fetched_at": "2026-12-01",
     "query": "Warsaw National Philharmonic / Filharmonia Narodowa, Jasna 5, 00-950, Warsaw, Warszawa"
+  },
+  "wilenska 23 03 414 warsaw warszawa polska": {
+    "display": "23, Wileńska, Praga I, Nowa Praga, Praga-Północ, Warszawa, województwo mazowieckie, 03-414, Polska",
+    "district": "praga-polnoc",
+    "fetched_at": "2026-12-16",
+    "query": "Wileńska 23, 03-414, Warsaw, Warszawa, Polska"
   }
 }
