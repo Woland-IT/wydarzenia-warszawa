@@ -29,6 +29,12 @@
     "fetched_at": "2026-12-07",
     "query": "Fosa 3, 02-768, Warszawa"
   },
+  "hala nr 1 warszawa polska": {
+    "display": "Hala Koszyki, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-667, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-19",
+    "query": "Hala nr 1, Warszawa, Polska"
+  },
   "klub hybrydy ul zlota 7 9 02 789 warsaw warszawa": {
     "display": "",
     "district": null,
@@ -83,6 +89,12 @@
     "fetched_at": "2026-12-01",
     "query": "Stara Galeria ZPAF, Plac Zamkowy 8, 00-227, Warszawa, Warszawa"
   },
+  "str kolejowa 8 10 01 210 warsaw warszawa polska": {
+    "display": "",
+    "district": null,
+    "fetched_at": "2026-12-19",
+    "query": "str. Kolejowa 8/10, 01-210, Warsaw, Warszawa, Polska"
+  },
   "tawerna korsarz ul gostynska 45 01 165 warszawa warszawa": {
     "display": "",
     "district": null,
@@ -110,13 +122,13 @@
   "ulica lazienkowska 6a warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-16",
+    "fetched_at": "2026-12-19",
     "query": "Ulica Łazienkowska 6A, Warszawa, Polska"
   },
   "ulica obroncow tobruku 40 warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-10",
+    "fetched_at": "2026-12-19",
     "query": "Ulica Obrońców Tobruku 40, Warszawa, Polska"
   },
   "ulice karowa browarna furmanska warszawa polska": {
