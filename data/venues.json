@@ -15,6 +15,10 @@
       "district": "praga-polnoc",
       "postcode": "03-436"
     },
+    "11 listopada 22 warsaw": {
+      "address": "11 Listopada 22, Warsaw",
+      "district": "praga-polnoc"
+    },
     "agrykola 1": {
       "address": "Agrykola 1, 00-460 Warszawa",
       "district": "srodmiescie",
@@ -360,6 +364,10 @@
       "district": "wilanow",
       "postcode": "02-797"
     },
+    "galeria kruzganek": {
+      "address": "Galeria Krużganek",
+      "district": "bielany"
+    },
     "galeria promocyjna": {
       "address": "Galeria Promocyjna",
       "district": "srodmiescie"
@@ -521,6 +529,11 @@
       "district": "srodmiescie",
       "postcode": "00-458"
     },
+    "jazdow 3 5": {
+      "address": "Jazdów 3/5, 00-458 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-458"
+    },
     "jazdow 3 9": {
       "address": "Jazdów 3/9, 00-458 Warszawa",
       "district": "srodmiescie",
@@ -645,6 +658,10 @@
       "address": "Krakowskie Przedmieście 66, 00-322 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-322"
+    },
+    "krakowskie przedmiescie 68": {
+      "address": "Krakowskie Przedmieście 68",
+      "district": "bielany"
     },
     "krasinskiego 25": {
       "address": "Krasińskiego 25, 00-999, Warszawa",
@@ -1718,9 +1735,8 @@
       "postcode": "00-040"
     },
     "warsaw": {
-      "address": "01-221, Warsaw",
-      "district": "wola",
-      "postcode": "01-221"
+      "address": "Warsaw",
+      "district": "srodmiescie"
     },
     "wawerskie centrum kultury filia zastow lucerny 13": {
       "address": "Wawerskie Centrum Kultury Filia Zastów, Lucerny 13",
@@ -2935,6 +2951,7 @@
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Perzyńskiego"
     },
     "biblioteka publiczna bielany biblioteka przy romaszewskiego": {
+      "address": "Romaszewskiego 19, 01-874 Warszawa",
       "district": "bielany",
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Romaszewskiego"
     },
@@ -3106,22 +3123,27 @@
       "name": "Biblioteka Publiczna Ursus"
     },
     "biblioteka publiczna ursus czytelnia nr xix": {
+      "address": "Kolorowa 17, 02-495 Warszawa",
       "district": "ursus",
       "name": "Biblioteka Publiczna Ursus – Czytelnia nr XIX"
     },
     "biblioteka publiczna ursus filia golabki": {
+      "address": "Czerwona Droga 6, 02-496 Warszawa",
       "district": "ursus",
       "name": "Biblioteka Publiczna Ursus – Filia \"Gołąbki\""
     },
     "biblioteka publiczna ursus filia niedzwiadek": {
+      "address": "Keniga 14, 02-495 Warszawa",
       "district": "ursus",
       "name": "Biblioteka Publiczna Ursus – Filia \"Niedźwiadek\""
     },
     "biblioteka publiczna ursus filia szamoty": {
+      "address": "Silnikowa 8a, 02-495 Warszawa",
       "district": "ursus",
       "name": "Biblioteka Publiczna Ursus – Filia Szamoty"
     },
     "biblioteka publiczna ursus oddzial czechowice": {
+      "address": "Plutonu AK „Torpedy” 47, 02-495 Warszawa",
       "district": "ursus",
       "name": "Biblioteka Publiczna Ursus – Oddział Czechowice"
     },
@@ -3327,11 +3349,11 @@
       "name": "Centrum Kultury Ursus – Dom Kultury Kolorowa"
     },
     "centrum kultury ursus dom kultury mis": {
-      "address": "Zagłoby 17, 02-495 Warszawa",
       "district": "ursus",
       "name": "Centrum Kultury Ursus – Dom Kultury Miś"
     },
     "centrum kultury ursus dom kultury portiernia": {
+      "address": "Traktorzystów 20, 02-495 Warszawa",
       "district": "ursus",
       "name": "Centrum Kultury Ursus – Dom Kultury Portiernia"
     },
@@ -3373,6 +3395,7 @@
       "name": "Centrum Promocji Kultury"
     },
     "chmury": {
+      "address": "11 Listopada 22, Warsaw",
       "district": "praga-polnoc",
       "name": "Chmury"
     },
@@ -3442,6 +3465,7 @@
       "name": "DK Zacisze"
     },
     "dobre miejsce": {
+      "address": "Galeria Krużganek",
       "district": "bielany",
       "name": "Dobre Miejsce"
     },
@@ -3945,6 +3969,10 @@
       "district": "srodmiescie",
       "name": "Komuna Warszawa"
     },
+    "kordegarda": {
+      "district": "srodmiescie",
+      "name": "Kordegarda"
+    },
     "kosciol matki bozej anielskiej": {
       "district": "mokotow",
       "name": "Kościół Matki Bożej Anielskiej"
@@ -4326,7 +4354,6 @@
       "name": "Ośrodek Kultury Wesoła"
     },
     "osrodek kultury wesola clxiii liceum ogolnoksztalcace im czeslawa niemena": {
-      "address": "Słowackiego 3, 05-075 Warszawa",
       "district": "wesola",
       "name": "Ośrodek Kultury Wesoła – CLXIII Liceum Ogólnokształcące im. Czesława Niemena"
     },
@@ -4360,6 +4387,11 @@
     "palac rzeczypospolitej": {
       "district": "srodmiescie",
       "name": "Pałac Rzeczypospolitej"
+    },
+    "palac staszica": {
+      "address": "ul. Nowy Świat 72, 00-330, Warszawa",
+      "district": "srodmiescie",
+      "name": "Pałac Staszica"
     },
     "palac staszica sala lustrzana": {
       "address": "ul. Nowy Świat 72, 00-330, Warszawa",
@@ -4583,7 +4615,7 @@
       "name": "Służewski Dom Kultury"
     },
     "smolna 38": {
-      "address": "Smolna 38, 00-375 Warszawa",
+      "address": "Warsaw",
       "district": "srodmiescie",
       "name": "Smolna 38"
     },
@@ -4604,7 +4636,6 @@
       "name": "Stacja Falenica"
     },
     "stacja muzeum": {
-      "address": "Towarowa 3, 00-811 Warszawa",
       "district": "wola",
       "name": "Stacja Muzeum"
     },
@@ -4680,6 +4711,7 @@
       "name": "Teatr Ateneum"
     },
     "teatr ateneum scena 20": {
+      "address": "Wybrzeże Kościuszkowskie 35, 00-379 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Ateneum – Scena 20"
     },
@@ -4734,6 +4766,7 @@
       "name": "Teatr Lalka"
     },
     "teatr malego widza": {
+      "address": "Jezuicka 4, 00-281 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Małego Widza"
     },
@@ -4743,10 +4776,12 @@
       "name": "Teatr Muzyczny ROMA"
     },
     "teatr narodowy": {
+      "address": "Wierzbowa 3, 00-094 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Narodowy"
     },
     "teatr ochoty": {
+      "address": "Reja 9, 02-053 Warszawa",
       "district": "ochota",
       "name": "Teatr Ochoty"
     },
@@ -4805,9 +4840,9 @@
       "name": "Teatr Syrena"
     },
     "teatr wielki opera narodowa": {
-      "address": "pl. Teatralny 1, 00-923 Warszawa",
+      "address": "Plac Teatralny 1, 00-950, Warszawa",
       "district": "srodmiescie",
-      "name": "Teatr Wielki — Opera Narodowa"
+      "name": "Teatr Wielki - Opera Narodowa"
     },
     "teatr wspolczesny": {
       "address": "Mokotowska 13, 00-641 Warszawa",
@@ -4994,6 +5029,7 @@
       "name": "Dom Kultury Włochy"
     },
     "wolny jazdow": {
+      "address": "Jazdów 3/5, 00-458 Warszawa",
       "district": "srodmiescie",
       "name": "Wolny Jazdów"
     },
