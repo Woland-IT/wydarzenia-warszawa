@@ -69,6 +69,11 @@
       "district": "srodmiescie",
       "postcode": "00-374"
     },
+    "al jerozolimskie 65 79": {
+      "address": "al. Jerozolimskie 65/79, 00-697, Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-697"
+    },
     "al niepodleglosci 19": {
       "address": "Al. Niepodległości 19, 02-653 Warszawa",
       "district": "mokotow",
@@ -1604,6 +1609,11 @@
       "address": "ul. Obozowa 60",
       "district": "wola"
     },
+    "ul obywatelska 1 u9": {
+      "address": "ul. Obywatelska 1/U9, 02-409, Warszawa",
+      "district": "ursus",
+      "postcode": "02-409"
+    },
     "ul pileckiego 122": {
       "address": "ul. Pileckiego 122, 02-781, Warszawa",
       "district": "ursynow",
@@ -1805,6 +1815,11 @@
       "address": "Wolska 75, 01-229 Warszawa",
       "district": "wola",
       "postcode": "01-229"
+    },
+    "wybrzeze kosciuszkowskie 18": {
+      "address": "Wybrzeże Kościuszkowskie 18, 00-390 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-390"
     },
     "wybrzeze kosciuszkowskie 2": {
       "address": "Wybrzeże Kościuszkowskie 2, 00-390 Warszawa",
@@ -2185,6 +2200,9 @@
     "00-695": {
       "district": "srodmiescie"
     },
+    "00-697": {
+      "district": "srodmiescie"
+    },
     "00-709": {
       "district": "mokotow"
     },
@@ -2429,6 +2447,9 @@
     "02-377": {
       "district": "ochota"
     },
+    "02-409": {
+      "district": "ursus"
+    },
     "02-421": {
       "district": "wlochy"
     },
@@ -2553,6 +2574,7 @@
     "03-001": {
       "district": "praga-polnoc"
     },
+    "03-005": {},
     "03-052": {
       "district": "bialoleka"
     },
@@ -2887,6 +2909,7 @@
       "name": "Biblioteka Publiczna Bemowo – Wypożyczalnia nr 141"
     },
     "biblioteka publiczna bemowo wypozyczalnia nr 143": {
+      "address": "Sternicza 98, 01-350 Warszawa",
       "district": "bemowo",
       "name": "Biblioteka Publiczna Bemowo – Wypożyczalnia nr 143"
     },
@@ -2920,6 +2943,10 @@
       "district": "bialoleka",
       "name": "Biblioteka Publiczna Białołęka – Wypożyczalnia Nr 124 Zielona"
     },
+    "biblioteka publiczna bialoleka wypozyczalnia nr 58": {
+      "district": "bialoleka",
+      "name": "Biblioteka Publiczna Białołęka – Wypożyczalnia Nr 58"
+    },
     "biblioteka publiczna bialoleka wypozyczalnia nr 69": {
       "district": "bialoleka",
       "name": "Biblioteka Publiczna Białołęka – Wypożyczalnia Nr 69"
@@ -2942,11 +2969,11 @@
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy al. Zjednoczenia"
     },
     "biblioteka publiczna bielany biblioteka przy boguslawskiego": {
+      "address": "Bogusławskiego 6a, 01-923 Warszawa",
       "district": "bielany",
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Bogusławskiego"
     },
     "biblioteka publiczna bielany biblioteka przy perzynskiego": {
-      "address": "Perzyńskiego 3, 01-855 Warszawa",
       "district": "bielany",
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Perzyńskiego"
     },
@@ -2960,6 +2987,7 @@
       "name": "Biblioteka Publiczna Bielany – Biblioteka przy Rudzkiej"
     },
     "biblioteka publiczna bielany mediateka start meta": {
+      "address": "Szegedyńska 13a, 01-957 Warszawa",
       "district": "bielany",
       "name": "Biblioteka Publiczna Bielany – Mediateka Start-Meta"
     },
@@ -2977,14 +3005,17 @@
       "name": "Biblioteka Publiczna Mokotów"
     },
     "biblioteka publiczna mokotow al niepodleglosci 19": {
+      "address": "Al. Niepodległości 19, 02-653 Warszawa",
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów – Al. Niepodległości 19"
     },
     "biblioteka publiczna mokotow biblioteka dla dzieci i mlodziezy nr xxxi": {
+      "address": "Tyniecka 40a, 02-621 Warszawa",
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów – Biblioteka dla Dzieci i Młodzieży nr XXXI"
     },
     "biblioteka publiczna mokotow biblioteka nr iii": {
+      "address": "Tuchlińska 2a, 02-695 Warszawa",
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów – Biblioteka nr III"
     },
@@ -3031,7 +3062,6 @@
       "name": "Biblioteka Publiczna Ochota – Biblioteka „Przy Baleya”"
     },
     "biblioteka publiczna ochota biblioteka przy zawiszy": {
-      "address": "Al. Jerozolimskie 121/123, 02-017 Warszawa",
       "district": "ochota",
       "name": "Biblioteka Publiczna Ochota – Biblioteka „Przy Zawiszy”"
     },
@@ -3111,10 +3141,12 @@
       "name": "Biblioteka Publiczna Śródmieście – Wypożyczalnia dla Dorosłych i Młodzieży Nr 67"
     },
     "biblioteka publiczna srodmiescie wypozyczalnia nr 7": {
+      "address": "Marszałkowska 55/73, 00-676 Warszawa",
       "district": "srodmiescie",
       "name": "Biblioteka Publiczna Śródmieście – Wypożyczalnia nr 7"
     },
     "biblioteka publiczna srodmiescie wypozyczalnia nr 97": {
+      "address": "Czerniakowska 178a, 00-440 Warszawa",
       "district": "srodmiescie",
       "name": "Biblioteka Publiczna Śródmieście – Wypożyczalnia nr 97"
     },
@@ -3189,6 +3221,7 @@
       "name": "Biblioteka Publiczna Wola – Ekoteka"
     },
     "biblioteka publiczna wola fantasmagoria": {
+      "address": "Młynarska 35A, 01-175 Warszawa",
       "district": "wola",
       "name": "Biblioteka Publiczna Wola – Fantasmagoria"
     },
@@ -3210,11 +3243,11 @@
       "name": "Biblioteka Publiczna Wola – Klub Podróżnika"
     },
     "biblioteka publiczna wola na kole": {
-      "address": "Ciołka 20, 01-443 Warszawa",
       "district": "wola",
       "name": "Biblioteka Publiczna Wola – Na Kole"
     },
     "biblioteka publiczna wola odolanka": {
+      "address": "Ordona 12F, 01-237 Warszawa",
       "district": "wola",
       "name": "Biblioteka Publiczna Wola – Odolanka"
     },
@@ -3282,7 +3315,6 @@
       "name": "Bielańskie Centrum Edukacji Kulturalnej"
     },
     "big book cafe": {
-      "address": "Dąbrowskiego 81, 02-503 Warszawa",
       "district": "mokotow",
       "name": "Big Book Cafe"
     },
@@ -3349,6 +3381,7 @@
       "name": "Centrum Kultury Ursus – Dom Kultury Kolorowa"
     },
     "centrum kultury ursus dom kultury mis": {
+      "address": "Zagłoby 17, 02-495 Warszawa",
       "district": "ursus",
       "name": "Centrum Kultury Ursus – Dom Kultury Miś"
     },
@@ -3367,6 +3400,7 @@
       "name": "Centrum Kultury Wilanów – Filia Branickiego"
     },
     "centrum kultury wilanow filia na placu vogla": {
+      "address": "Vogla 62, 02-990 Warszawa",
       "district": "wilanow",
       "name": "Centrum Kultury Wilanów – Filia na Placu Vogla"
     },
@@ -3389,6 +3423,15 @@
     "centrum kultury wilanow stacja wilanow": {
       "district": "wilanow",
       "name": "Centrum Kultury Wilanów – Stacja Wilanów"
+    },
+    "centrum nauki kopernik": {
+      "district": "srodmiescie",
+      "name": "Centrum Nauki Kopernik"
+    },
+    "centrum nauki kopernik wytwornia": {
+      "address": "Wybrzeże Kościuszkowskie 18, 00-390 Warszawa",
+      "district": "srodmiescie",
+      "name": "Centrum Nauki Kopernik – Wytwórnia"
     },
     "centrum promocji kultury": {
       "district": "praga-poludnie",
@@ -3413,11 +3456,11 @@
       "name": "DESA Unicum"
     },
     "dk kadr": {
+      "address": "Rzymowskiego 32, 02-697 Warszawa",
       "district": "mokotow",
       "name": "DK Kadr"
     },
     "dk lowicka": {
-      "address": "Łowicka 21, 02-502 Warszawa",
       "district": "mokotow",
       "name": "DK Łowicka"
     },
@@ -3455,7 +3498,6 @@
       "name": "DK Śródmieście – Scena na Smolnej"
     },
     "dk swit": {
-      "address": "Wysockiego 11, 03-371 Warszawa",
       "district": "targowek",
       "name": "DK Świt"
     },
@@ -3593,6 +3635,10 @@
       "district": "wlochy",
       "name": "Dzielnica Włochy"
     },
+    "dzielnica wola": {
+      "district": "wola",
+      "name": "Dzielnica Wola"
+    },
     "dzik dom zabawy i kultury": {
       "address": "Belwederska 44A, 00-594 Warszawa",
       "district": "srodmiescie",
@@ -3624,6 +3670,11 @@
     "fina": {
       "district": "mokotow",
       "name": "FINA"
+    },
+    "floor no 2 restaurant": {
+      "address": "al. Jerozolimskie 65/79, 00-697, Warszawa",
+      "district": "srodmiescie",
+      "name": "Floor No. 2 Restaurant"
     },
     "fotoplastikon warszawski": {
       "district": "srodmiescie",
@@ -3783,9 +3834,12 @@
       "name": "Instytut Fotografii Fort"
     },
     "instytut pileckiego": {
-      "address": "Sienna 82, 00-815 Warszawa",
       "district": "wola",
       "name": "Instytut Pileckiego"
+    },
+    "instytut pileckiego galeria w domu bez kantow": {
+      "district": "srodmiescie",
+      "name": "Instytut Pileckiego – Galeria w Domu Bez Kantów"
     },
     "interpretacji zabytku": {
       "district": "srodmiescie",
@@ -3886,7 +3940,6 @@
       "name": "KinoGram"
     },
     "kinoteka": {
-      "address": "pl. Defilad 1, 00-110 Warszawa",
       "district": "srodmiescie",
       "name": "Kinoteka"
     },
@@ -4101,7 +4154,6 @@
       "name": "Mastak"
     },
     "mazowiecki instytut kultury": {
-      "address": "Elektoralna 12, 00-139 Warszawa",
       "district": "srodmiescie",
       "name": "Mazowiecki Instytut Kultury"
     },
@@ -4285,6 +4337,14 @@
       "district": "srodmiescie",
       "name": "Narodowy Instytut Kultury i Dziedzictwa Wsi"
     },
+    "nauki kopernik": {
+      "district": "srodmiescie",
+      "name": "Centrum Nauki Kopernik"
+    },
+    "nauki kopernik wytwornia": {
+      "district": "srodmiescie",
+      "name": "Centrum Nauki Kopernik – Wytwórnia"
+    },
     "niebo": {
       "address": "Nowy Świat 21C, 00-001, Warsaw",
       "district": "srodmiescie",
@@ -4368,6 +4428,10 @@
     "osrodek kultury wesola siedziba glowna": {
       "district": "wesola",
       "name": "Ośrodek Kultury Wesoła – siedziba główna"
+    },
+    "otwarta kolonia wck": {
+      "district": "wola",
+      "name": "Otwarta Kolonia WCK"
     },
     "palac kultury i nauki": {
       "address": "pl. Defilad 1, 00-110 Warszawa",
@@ -4508,7 +4572,6 @@
       "name": "Pracownia Duży Pokój"
     },
     "pracownia karola tchorka": {
-      "address": "Smolna 36, 00-375 Warszawa",
       "district": "srodmiescie",
       "name": "Pracownia Karola Tchorka"
     },
@@ -4600,6 +4663,11 @@
     "sektor 6d": {
       "district": "praga-polnoc",
       "name": "Sektor 6D"
+    },
+    "semola pizza i restauracja ursus": {
+      "address": "ul. Obywatelska 1/U9, 02-409, Warszawa",
+      "district": "ursus",
+      "name": "Semola Pizza i Restauracja Ursus"
     },
     "sensorysie": {
       "address": "Różana 8, 02-548 Warszawa",
@@ -4836,6 +4904,7 @@
       "name": "Teatr Studio"
     },
     "teatr syrena": {
+      "address": "Litewska 3, 00-589 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Syrena"
     },
@@ -4850,6 +4919,7 @@
       "name": "Teatr Współczesny"
     },
     "teatr zydowski": {
+      "address": "Senatorska 35, 00-099 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Żydowski"
     },
@@ -4969,6 +5039,7 @@
       "name": "Wawerskie Centrum Kultury – Filia Anin"
     },
     "wawerskie centrum kultury filia falenica": {
+      "address": "Walcownicza 2, 04-921 Warszawa",
       "district": "wawer",
       "name": "Wawerskie Centrum Kultury – Filia Falenica"
     },
@@ -5037,6 +5108,10 @@
       "address": "Jazdów 10/5, 00-458 Warszawa",
       "district": "srodmiescie",
       "name": "Wolny Jazdów – Sołectwo"
+    },
+    "wolskie centrum kultury": {
+      "district": "wola",
+      "name": "Wolskie Centrum Kultury"
     },
     "wspolczesny": {
       "district": "srodmiescie",

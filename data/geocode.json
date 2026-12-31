@@ -5,6 +5,12 @@
     "fetched_at": "2026-12-01",
     "query": "2Koła, Tunelowa 2, 01-221, Warsaw, Warszawa"
   },
+  "al jerozolimskie 65 79 00 697 warszawa": {
+    "display": "Centrum LIM, 65/79, Aleje Jerozolimskie, Koszyki, Śródmieście Południowe, Śródmieście, Warszawa, województwo mazowieckie, 00-697, Polska",
+    "district": "srodmiescie",
+    "fetched_at": "2026-12-31",
+    "query": "al. Jerozolimskie 65/79, 00-697, Warszawa"
+  },
   "centrum e10 ul elektronowa 10 03 219 warszawa warszawa": {
     "display": "",
     "district": null,
@@ -92,7 +98,7 @@
   "str kolejowa 8 10 01 210 warsaw warszawa polska": {
     "display": "",
     "district": null,
-    "fetched_at": "2026-12-28",
+    "fetched_at": "2026-12-31",
     "query": "str. Kolejowa 8/10, 01-210, Warsaw, Warszawa, Polska"
   },
   "tawerna korsarz ul gostynska 45 01 165 warszawa warszawa": {
