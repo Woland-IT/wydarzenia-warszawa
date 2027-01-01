@@ -406,6 +406,10 @@
       "district": "wola",
       "postcode": "01-186"
     },
+    "grochowska 23 31": {
+      "address": "Grochowska 23/31",
+      "district": "srodmiescie"
+    },
     "grochowska 272": {
       "address": "Grochowska 272, 03-849 Warszawa",
       "district": "praga-poludnie",
@@ -1570,6 +1574,11 @@
       "address": "ul. Łazienkowska 6A",
       "district": "srodmiescie"
     },
+    "ul marszalkowska 115": {
+      "address": "ul. Marszałkowska 115, 00-102, Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-102"
+    },
     "ul mazowiecka 9": {
       "address": "ul. Mazowiecka 9, 00-052, Warszawa",
       "district": "srodmiescie",
@@ -1823,6 +1832,11 @@
     },
     "wybrzeze kosciuszkowskie 2": {
       "address": "Wybrzeże Kościuszkowskie 2, 00-390 Warszawa",
+      "district": "srodmiescie",
+      "postcode": "00-390"
+    },
+    "wybrzeze kosciuszkowskie 20": {
+      "address": "Wybrzeże Kościuszkowskie 20, 00-390 Warszawa",
       "district": "srodmiescie",
       "postcode": "00-390"
     },
@@ -2859,6 +2873,7 @@
       "name": "Bemowskie Centrum Kultury – Osiedlowy Klub Kultury"
     },
     "bemowskie centrum kultury sala widowiskowa": {
+      "address": "Konarskiego 20, 01-464 Warszawa",
       "district": "bemowo",
       "name": "Bemowskie Centrum Kultury – Sala Widowiskowa"
     },
@@ -2883,6 +2898,10 @@
       "address": "Koszykowa 26/28, 00-553 Warszawa",
       "district": "srodmiescie",
       "name": "Biblioteka na Koszykowej"
+    },
+    "biblioteka odolanka j k ordona 12 f": {
+      "district": "wola",
+      "name": "Biblioteka „Odolanka”, J.K. Ordona 12 F"
     },
     "biblioteka publiczna bemowo": {
       "district": "bemowo",
@@ -3037,6 +3056,7 @@
       "name": "Biblioteka Publiczna Mokotów – Wypożyczalnia nr 104"
     },
     "biblioteka publiczna mokotow wypozyczalnia nr 140": {
+      "address": "Mozarta 1, 02-736 Warszawa",
       "district": "mokotow",
       "name": "Biblioteka Publiczna Mokotów – Wypożyczalnia nr 140"
     },
@@ -3066,6 +3086,7 @@
       "name": "Biblioteka Publiczna Ochota – Biblioteka „Przy Zawiszy”"
     },
     "biblioteka publiczna ochota biblioteka przystanek ksiazka": {
+      "address": "Grójecka 42, 02-320 Warszawa",
       "district": "ochota",
       "name": "Biblioteka Publiczna Ochota – Biblioteka „Przystanek Ksiażka”"
     },
@@ -3243,6 +3264,7 @@
       "name": "Biblioteka Publiczna Wola – Klub Podróżnika"
     },
     "biblioteka publiczna wola na kole": {
+      "address": "Ciołka 20, 01-443 Warszawa",
       "district": "wola",
       "name": "Biblioteka Publiczna Wola – Na Kole"
     },
@@ -3252,6 +3274,7 @@
       "name": "Biblioteka Publiczna Wola – Odolanka"
     },
     "biblioteka publiczna wola poliglotka": {
+      "address": "Nowolipki 21, 01-006 Warszawa",
       "district": "wola",
       "name": "Biblioteka Publiczna Wola – Poliglotka"
     },
@@ -3268,6 +3291,7 @@
       "name": "Biblioteka Publiczna Żoliborz – Czytelnia Naukowa nr XVI"
     },
     "biblioteka publiczna zoliborz ul broniewskiego 9a": {
+      "address": "Broniewskiego 9a, 01-780 Warszawa",
       "district": "zoliborz",
       "name": "Biblioteka Publiczna Żoliborz – ul. Broniewskiego 9a"
     },
@@ -3306,6 +3330,7 @@
       "name": "Biblioteka w Wesołej – Filia w Starej Miłosnej"
     },
     "bielanski ok": {
+      "address": "Goldoniego 1, 01-906 Warszawa",
       "district": "bielany",
       "name": "Bielański OK"
     },
@@ -3319,6 +3344,7 @@
       "name": "Big Book Cafe"
     },
     "big book cafe mdm": {
+      "address": "Koszykowa 34/50, 00-675 Warszawa",
       "district": "srodmiescie",
       "name": "Big Book Cafe MDM"
     },
@@ -3421,6 +3447,7 @@
       "name": "Centrum Kultury Wilanów – siedziba główna"
     },
     "centrum kultury wilanow stacja wilanow": {
+      "address": "Stanisława Kostki Potockiego 31, 02-958 Warszawa",
       "district": "wilanow",
       "name": "Centrum Kultury Wilanów – Stacja Wilanów"
     },
@@ -3432,6 +3459,11 @@
       "address": "Wybrzeże Kościuszkowskie 18, 00-390 Warszawa",
       "district": "srodmiescie",
       "name": "Centrum Nauki Kopernik – Wytwórnia"
+    },
+    "centrum nauki kopernik wytwornia pracownia przewrotu kopernikanskiego": {
+      "address": "Wybrzeże Kościuszkowskie 18, 00-390 Warszawa",
+      "district": "srodmiescie",
+      "name": "Centrum Nauki Kopernik – Wytwórnia (Pracownia Przewrotu Kopernikańskiego)"
     },
     "centrum promocji kultury": {
       "district": "praga-poludnie",
@@ -3461,6 +3493,7 @@
       "name": "DK Kadr"
     },
     "dk lowicka": {
+      "address": "Łowicka 21, 02-502 Warszawa",
       "district": "mokotow",
       "name": "DK Łowicka"
     },
@@ -3512,6 +3545,7 @@
       "name": "Dobre Miejsce"
     },
     "dok ursynow": {
+      "address": "Kajakowa 12b, 02-838 Warszawa",
       "district": "ursynow",
       "name": "DOK Ursynów"
     },
@@ -3649,9 +3683,8 @@
       "name": "Centrum E10"
     },
     "expo xxi": {
-      "address": "Prądzyńskiego 12/14, 01-222, Warsaw",
       "district": "wola",
-      "name": "Expo XXI"
+      "name": "EXPO XXI"
     },
     "falcon": {
       "district": "bialoleka",
@@ -3865,7 +3898,6 @@
       "name": "Jassmine"
     },
     "k bar powisle": {
-      "address": "Al. 3 Maja / Kruczkowskiego, 00-380 Warszawa",
       "district": "srodmiescie",
       "name": "K-Bar Powiśle"
     },
@@ -3977,7 +4009,6 @@
       "name": "Klub Mechanik"
     },
     "klub oczki": {
-      "address": "Oczki 1A, 02-007 Warszawa",
       "district": "srodmiescie",
       "name": "Klub Oczki"
     },
@@ -4018,7 +4049,6 @@
       "name": "Klub Komediowy"
     },
     "komuna warszawa": {
-      "address": "Emilii Plater 31, 00-688 Warszawa",
       "district": "srodmiescie",
       "name": "Komuna Warszawa"
     },
@@ -4193,7 +4223,6 @@
       "name": "Monkey Love"
     },
     "moon warsaw": {
-      "address": "Wioślarska 6, 00-411 Warszawa",
       "district": "srodmiescie",
       "name": "Moon Warsaw"
     },
@@ -4262,6 +4291,7 @@
       "name": "Muzeum Azji i Pacyfiku"
     },
     "muzeum drukarstwa": {
+      "address": "Ząbkowska 23/25, 03-736 Warszawa",
       "district": "praga-polnoc",
       "name": "Muzeum Drukarstwa"
     },
@@ -4344,6 +4374,10 @@
     "nauki kopernik wytwornia": {
       "district": "srodmiescie",
       "name": "Centrum Nauki Kopernik – Wytwórnia"
+    },
+    "nauki kopernik wytwornia pracownia przewrotu kopernikanskiego": {
+      "district": "srodmiescie",
+      "name": "Centrum Nauki Kopernik – Wytwórnia (Pracownia Przewrotu Kopernikańskiego)"
     },
     "niebo": {
       "address": "Nowy Świat 21C, 00-001, Warsaw",
@@ -4564,6 +4598,7 @@
       "name": "Pracovnia Art-Club"
     },
     "pracownia artystki": {
+      "address": "Grochowska 23/31",
       "district": "srodmiescie",
       "name": "Pracownia artystki"
     },
@@ -4576,6 +4611,7 @@
       "name": "Pracownia Karola Tchorka"
     },
     "progresja": {
+      "address": "Fort Wola 22, 01-258 Warszawa",
       "district": "wola",
       "name": "Progresja"
     },
@@ -4643,6 +4679,7 @@
       "name": "Salon Akademii ASP"
     },
     "salto bar": {
+      "address": "Sady Żoliborskie 4, 01-772 Warszawa",
       "district": "zoliborz",
       "name": "Salto bar"
     },
@@ -4789,7 +4826,7 @@
       "name": "Teatr Baj"
     },
     "teatr capitol": {
-      "address": "Marszałkowska 115, 00-102 Warszawa",
+      "address": "ul. Marszałkowska 115, 00-102, Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Capitol"
     },
@@ -4819,7 +4856,6 @@
       "name": "Teatr Kamienica - Scena ORLA"
     },
     "teatr komedia": {
-      "address": "Słowackiego 19a, 01-592 Warszawa",
       "district": "zoliborz",
       "name": "Teatr Komedia"
     },
@@ -4879,12 +4915,10 @@
       "name": "Teatr Polski im. Arnolda Szyfmana"
     },
     "teatr potem o tem": {
-      "address": "Nowolipki 2/2a, 00-160 Warszawa",
       "district": "srodmiescie",
       "name": "Teatr Potem-o-tem"
     },
     "teatr powszechny": {
-      "address": "Jana Zamoyskiego 20, 03-801 Warszawa",
       "district": "praga-poludnie",
       "name": "Teatr Powszechny"
     },
